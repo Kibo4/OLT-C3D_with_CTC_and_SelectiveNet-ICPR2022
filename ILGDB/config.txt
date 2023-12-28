@@ -1,0 +1,6 @@
+{
+"thresholdCuDi" : 22,
+"multiplierCoord" : 0.2,
+"dimensionsOutputImage" : [40,40],
+"slidingWindowSize" : 2
+}

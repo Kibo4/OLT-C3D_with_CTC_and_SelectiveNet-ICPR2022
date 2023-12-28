@@ -1,0 +1,5 @@
+{
+"thresholdCuDi" : 50, #should be 65
+"multiplierCoord" : 0.03,
+"dimensionsOutputImage" : [40,40]
+}

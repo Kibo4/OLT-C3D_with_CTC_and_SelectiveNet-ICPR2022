@@ -1,0 +1,4614 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with matplotlib (https://matplotlib.org/) -->
+<svg height="2448pt" version="1.1" viewBox="0 0 14472 2448" width="14472pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+*{stroke-linecap:butt;stroke-linejoin:round;}
+  </style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 2448 
+L 14472 2448 
+L 14472 0 
+L 0 0 
+z
+" style="fill:#ffffff;"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 1809 1272.24 
+L 13024.8 1272.24 
+L 13024.8 837.36 
+L 1809 837.36 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g id="patch_3">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 1809 1272.24 
+L 1864.8 1272.24 
+L 1864.8 402.48 
+L 1809 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_4">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 1864.8 1272.24 
+L 1920.6 1272.24 
+L 1920.6 402.48 
+L 1864.8 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_5">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 1920.6 1272.24 
+L 1976.4 1272.24 
+L 1976.4 402.48 
+L 1920.6 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_6">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 1976.4 1272.24 
+L 2032.2 1272.24 
+L 2032.2 402.48 
+L 1976.4 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_7">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2032.2 1272.24 
+L 2088 1272.24 
+L 2088 402.48 
+L 2032.2 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_8">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2088 1272.24 
+L 2143.8 1272.24 
+L 2143.8 402.48 
+L 2088 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_9">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2143.8 1272.24 
+L 2199.6 1272.24 
+L 2199.6 402.48 
+L 2143.8 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_10">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2199.6 1272.24 
+L 2255.4 1272.24 
+L 2255.4 402.48 
+L 2199.6 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_11">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2255.4 1272.24 
+L 2311.2 1272.24 
+L 2311.2 402.48 
+L 2255.4 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_12">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2311.2 1272.24 
+L 2367 1272.24 
+L 2367 402.48 
+L 2311.2 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_13">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2367 1272.24 
+L 2422.8 1272.24 
+L 2422.8 402.48 
+L 2367 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_14">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2422.8 1272.24 
+L 2478.6 1272.24 
+L 2478.6 402.48 
+L 2422.8 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_15">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2478.6 1272.24 
+L 2534.4 1272.24 
+L 2534.4 402.48 
+L 2478.6 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_16">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2534.4 1272.24 
+L 2590.2 1272.24 
+L 2590.2 402.48 
+L 2534.4 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_17">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2590.2 1272.24 
+L 2646 1272.24 
+L 2646 402.48 
+L 2590.2 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_18">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2646 1272.24 
+L 2701.8 1272.24 
+L 2701.8 402.48 
+L 2646 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_19">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2701.8 1272.24 
+L 2757.6 1272.24 
+L 2757.6 402.48 
+L 2701.8 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_20">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2757.6 1272.24 
+L 2813.4 1272.24 
+L 2813.4 402.48 
+L 2757.6 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_21">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2813.4 1272.24 
+L 2869.2 1272.24 
+L 2869.2 402.48 
+L 2813.4 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_22">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2869.2 1272.24 
+L 2925 1272.24 
+L 2925 402.48 
+L 2869.2 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_23">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2925 1272.24 
+L 2980.8 1272.24 
+L 2980.8 402.48 
+L 2925 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_24">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 2980.8 1272.24 
+L 3036.6 1272.24 
+L 3036.6 402.48 
+L 2980.8 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_25">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3036.6 1272.24 
+L 3092.4 1272.24 
+L 3092.4 402.48 
+L 3036.6 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_26">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3092.4 1272.24 
+L 3148.2 1272.24 
+L 3148.2 402.48 
+L 3092.4 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_27">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3148.2 1272.24 
+L 3204 1272.24 
+L 3204 402.48 
+L 3148.2 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_28">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3204 1272.24 
+L 3259.8 1272.24 
+L 3259.8 402.48 
+L 3204 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_29">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3259.8 1272.24 
+L 3315.6 1272.24 
+L 3315.6 402.48 
+L 3259.8 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_30">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3315.6 1272.24 
+L 3371.4 1272.24 
+L 3371.4 402.48 
+L 3315.6 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_31">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3371.4 1272.24 
+L 3427.2 1272.24 
+L 3427.2 402.48 
+L 3371.4 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_32">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3427.2 1272.24 
+L 3483 1272.24 
+L 3483 402.48 
+L 3427.2 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_33">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3483 1272.24 
+L 3538.8 1272.24 
+L 3538.8 402.48 
+L 3483 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_34">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3538.8 1272.24 
+L 3594.6 1272.24 
+L 3594.6 402.48 
+L 3538.8 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_35">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3594.6 1272.24 
+L 3650.4 1272.24 
+L 3650.4 402.48 
+L 3594.6 402.48 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_36">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3650.4 1272.24 
+L 3706.2 1272.24 
+L 3706.2 402.48 
+L 3650.4 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_37">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3706.2 1272.24 
+L 3762 1272.24 
+L 3762 402.48 
+L 3706.2 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_38">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3762 1272.24 
+L 3817.8 1272.24 
+L 3817.8 402.48 
+L 3762 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_39">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3817.8 1272.24 
+L 3873.6 1272.24 
+L 3873.6 402.48 
+L 3817.8 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_40">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3873.6 1272.24 
+L 3929.4 1272.24 
+L 3929.4 402.48 
+L 3873.6 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_41">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3929.4 1272.24 
+L 3985.2 1272.24 
+L 3985.2 402.48 
+L 3929.4 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_42">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 3985.2 1272.24 
+L 4041 1272.24 
+L 4041 402.48 
+L 3985.2 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_43">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4041 1272.24 
+L 4096.8 1272.24 
+L 4096.8 402.48 
+L 4041 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_44">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4096.8 1272.24 
+L 4152.6 1272.24 
+L 4152.6 402.48 
+L 4096.8 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_45">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4152.6 1272.24 
+L 4208.4 1272.24 
+L 4208.4 402.48 
+L 4152.6 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_46">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4208.4 1272.24 
+L 4264.2 1272.24 
+L 4264.2 402.48 
+L 4208.4 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_47">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4264.2 1272.24 
+L 4320 1272.24 
+L 4320 402.48 
+L 4264.2 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_48">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4320 1272.24 
+L 4375.8 1272.24 
+L 4375.8 402.48 
+L 4320 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_49">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4375.8 1272.24 
+L 4431.6 1272.24 
+L 4431.6 402.48 
+L 4375.8 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_50">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4431.6 1272.24 
+L 4487.4 1272.24 
+L 4487.4 402.48 
+L 4431.6 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_51">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4487.4 1272.24 
+L 4543.2 1272.24 
+L 4543.2 402.48 
+L 4487.4 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_52">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4543.2 1272.24 
+L 4599 1272.24 
+L 4599 402.48 
+L 4543.2 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_53">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4599 1272.24 
+L 4654.8 1272.24 
+L 4654.8 402.48 
+L 4599 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_54">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4654.8 1272.24 
+L 4710.6 1272.24 
+L 4710.6 402.48 
+L 4654.8 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_55">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4710.6 1272.24 
+L 4766.4 1272.24 
+L 4766.4 402.48 
+L 4710.6 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_56">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4766.4 1272.24 
+L 4822.2 1272.24 
+L 4822.2 402.48 
+L 4766.4 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_57">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4822.2 1272.24 
+L 4878 1272.24 
+L 4878 402.48 
+L 4822.2 402.48 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_58">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4878 1272.24 
+L 4933.8 1272.24 
+L 4933.8 402.48 
+L 4878 402.48 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_59">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4933.8 1272.24 
+L 4989.6 1272.24 
+L 4989.6 402.48 
+L 4933.8 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_60">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 4989.6 1272.24 
+L 5045.4 1272.24 
+L 5045.4 402.48 
+L 4989.6 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_61">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5045.4 1272.24 
+L 5101.2 1272.24 
+L 5101.2 402.48 
+L 5045.4 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_62">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5101.2 1272.24 
+L 5157 1272.24 
+L 5157 402.48 
+L 5101.2 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_63">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5157 1272.24 
+L 5212.8 1272.24 
+L 5212.8 402.48 
+L 5157 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_64">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5212.8 1272.24 
+L 5268.6 1272.24 
+L 5268.6 402.48 
+L 5212.8 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_65">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5268.6 1272.24 
+L 5324.4 1272.24 
+L 5324.4 402.48 
+L 5268.6 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_66">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5324.4 1272.24 
+L 5380.2 1272.24 
+L 5380.2 402.48 
+L 5324.4 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_67">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5380.2 1272.24 
+L 5436 1272.24 
+L 5436 402.48 
+L 5380.2 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_68">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5436 1272.24 
+L 5491.8 1272.24 
+L 5491.8 402.48 
+L 5436 402.48 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_69">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5491.8 1272.24 
+L 5547.6 1272.24 
+L 5547.6 402.48 
+L 5491.8 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_70">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5547.6 1272.24 
+L 5603.4 1272.24 
+L 5603.4 402.48 
+L 5547.6 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_71">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5603.4 1272.24 
+L 5659.2 1272.24 
+L 5659.2 402.48 
+L 5603.4 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_72">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5659.2 1272.24 
+L 5715 1272.24 
+L 5715 402.48 
+L 5659.2 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_73">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5715 1272.24 
+L 5770.8 1272.24 
+L 5770.8 402.48 
+L 5715 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_74">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5770.8 1272.24 
+L 5826.6 1272.24 
+L 5826.6 402.48 
+L 5770.8 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_75">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5826.6 1272.24 
+L 5882.4 1272.24 
+L 5882.4 402.48 
+L 5826.6 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_76">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5882.4 1272.24 
+L 5938.2 1272.24 
+L 5938.2 402.48 
+L 5882.4 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_77">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5938.2 1272.24 
+L 5994 1272.24 
+L 5994 402.48 
+L 5938.2 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_78">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 5994 1272.24 
+L 6049.8 1272.24 
+L 6049.8 402.48 
+L 5994 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_79">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6049.8 1272.24 
+L 6105.6 1272.24 
+L 6105.6 402.48 
+L 6049.8 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_80">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6105.6 1272.24 
+L 6161.4 1272.24 
+L 6161.4 402.48 
+L 6105.6 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_81">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6161.4 1272.24 
+L 6217.2 1272.24 
+L 6217.2 402.48 
+L 6161.4 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_82">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6217.2 1272.24 
+L 6273 1272.24 
+L 6273 402.48 
+L 6217.2 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_83">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6273 1272.24 
+L 6328.8 1272.24 
+L 6328.8 402.48 
+L 6273 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_84">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6328.8 1272.24 
+L 6384.6 1272.24 
+L 6384.6 402.48 
+L 6328.8 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_85">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6384.6 1272.24 
+L 6440.4 1272.24 
+L 6440.4 402.48 
+L 6384.6 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_86">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6440.4 1272.24 
+L 6496.2 1272.24 
+L 6496.2 402.48 
+L 6440.4 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_87">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6496.2 1272.24 
+L 6552 1272.24 
+L 6552 402.48 
+L 6496.2 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_88">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6552 1272.24 
+L 6607.8 1272.24 
+L 6607.8 402.48 
+L 6552 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_89">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6607.8 1272.24 
+L 6663.6 1272.24 
+L 6663.6 402.48 
+L 6607.8 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_90">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6663.6 1272.24 
+L 6719.4 1272.24 
+L 6719.4 402.48 
+L 6663.6 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_91">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6719.4 1272.24 
+L 6775.2 1272.24 
+L 6775.2 402.48 
+L 6719.4 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_92">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6775.2 1272.24 
+L 6831 1272.24 
+L 6831 402.48 
+L 6775.2 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="patch_93">
+    <path clip-path="url(#p8e23ff9ca9)" d="M 6831 1272.24 
+L 6886.8 1272.24 
+L 6886.8 402.48 
+L 6831 402.48 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_94">
+    <path d="M 1809 1272.24 
+L 1809 837.36 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_95">
+    <path d="M 13024.8 1272.24 
+L 13024.8 837.36 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_96">
+    <path d="M 1809 1272.24 
+L 13024.8 1272.24 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_97">
+    <path d="M 1809 837.36 
+L 13024.8 837.36 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_98">
+    <path d="M 1809 376.02 
+L 1864.8 376.02 
+L 1864.8 320.22 
+L 1809 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p5708d057c7)">
+    <image height="56.16" id="imagea647b1d0fb" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="1809" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOhJREFUeJzt2jEKwzAQAEEp5P9PjtLIRUpvCmGYAZfCZn3FFZpjjDW47XX6A55KuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuOhIuM9+nszERe8TL51r356d89a5tX5v3a59/sTfN3HRHC5PJyYuEi4SLhIuEi46ssf969rn7HEPZI+LTFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXPQFk/MPmBURp5QAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="patch_99">
+    <path d="M 1809 376.02 
+L 1809 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_100">
+    <path d="M 1864.8 376.02 
+L 1864.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_101">
+    <path d="M 1809 376.02 
+L 1864.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_102">
+    <path d="M 1809 320.22 
+L 1864.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_103">
+    <path d="M 1864.8 376.02 
+L 1920.6 376.02 
+L 1920.6 320.22 
+L 1864.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pfa926b0732)">
+    <image height="56.16" id="imagee4b900f42a" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="1864.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOdJREFUeJzt2iEOwzAQAEG76v+fXJeYBGYL3EgzUqCVaHPggOcYYw1ue53+gKcSLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLjoS7rOfJzNx0fvES+fat2fnvHVureut27XPn/j7Ji6aw+XpxMRFwkXCRcJFwkVH9rhf/cM+Z+Iie1xk4iLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhoi+L2w+YgWff6wAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="patch_104">
+    <path d="M 1864.8 376.02 
+L 1864.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_105">
+    <path d="M 1920.6 376.02 
+L 1920.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_106">
+    <path d="M 1864.8 376.02 
+L 1920.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_107">
+    <path d="M 1864.8 320.22 
+L 1920.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_108">
+    <path d="M 1920.6 376.02 
+L 1976.4 376.02 
+L 1976.4 320.22 
+L 1920.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p23f0c3727c)">
+    <image height="56.16" id="image473d65022e" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="1920.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOlJREFUeJzt2jEKwzAQAEEp5P9PjtKoTcAbiDDMgEvLZrniCs0xxhpc9jj9A3clXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXHQk3Gs/d2bioueJj861b8/Oeem9tb7ful37vH9Mg4mL5nB5OjFxkXCRcJFwkXDRkT3uV5/2OXvcDdjjIhMXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRe9AXOTD5j1rt9YAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="patch_109">
+    <path d="M 1920.6 376.02 
+L 1920.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_110">
+    <path d="M 1976.4 376.02 
+L 1976.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_111">
+    <path d="M 1920.6 376.02 
+L 1976.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_112">
+    <path d="M 1920.6 320.22 
+L 1976.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_113">
+    <path d="M 1976.4 376.02 
+L 2032.2 376.02 
+L 2032.2 320.22 
+L 1976.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc1450c2e92)">
+    <image height="56.16" id="image1fdeb164be" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="1976.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOlJREFUeJzt2jEKwzAQAEEp5P9PjtK4T7whyIYZcGnZLFdcoTnGWIPTHrt/4K6Ei4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi7aEex3PnZm46Lnjo3Mdt2fnPPXeWt/dul3Huf+cChMXzeHydGLiIuEi4SLhIuGiLXvcrz7tc/a4C7PHRSYuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi56A2NjD5jeqbsNAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10"/>
+   <g id="patch_114">
+    <path d="M 1976.4 376.02 
+L 1976.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_115">
+    <path d="M 2032.2 376.02 
+L 2032.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_116">
+    <path d="M 1976.4 376.02 
+L 2032.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_117">
+    <path d="M 1976.4 320.22 
+L 2032.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_118">
+    <path d="M 2032.2 376.02 
+L 2088 376.02 
+L 2088 320.22 
+L 2032.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p7b240eec72)">
+    <image height="56.16" id="image07b433aa24" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2032.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOlJREFUeJzt2kEKwjAARcFEev8jGze5QJ9KKMyAy9by+IssMscYa3Db6/QHPJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFw0ZFw7/17MouLrhN/Ote+PTvnrefWunfrdu33/2MdFhfN4fJ0YnGRcJFwkXCRcNGRc9y3ynnu1wuxuMg5LrK4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLjoA0sjD5hx7YfkAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_11"/>
+   <g id="matplotlib.axis_12"/>
+   <g id="patch_119">
+    <path d="M 2032.2 376.02 
+L 2032.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_120">
+    <path d="M 2088 376.02 
+L 2088 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_121">
+    <path d="M 2032.2 376.02 
+L 2088 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_122">
+    <path d="M 2032.2 320.22 
+L 2088 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_123">
+    <path d="M 2088 376.02 
+L 2143.8 376.02 
+L 2143.8 320.22 
+L 2088 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p5e8d37191a)">
+    <image height="56.16" id="imageb2ad512ea5" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2088" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPZJREFUeJzt2jEKg0AARcHdkPsfOZvGIk0KnwmizIClKI8PWuwcY6zBbo+zX+CqhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhItOCffariuzuOh5xkPn2k7PzrnrvrWOn7qdO5/5jcVFc9z48PTnQte2tF8txeKiWy/unywuEi4SLjrlP+6oI/9zv/q6WlzkqxpZXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRc9AbgfROWNRbQ0wAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_13"/>
+   <g id="matplotlib.axis_14"/>
+   <g id="patch_124">
+    <path d="M 2088 376.02 
+L 2088 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_125">
+    <path d="M 2143.8 376.02 
+L 2143.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_126">
+    <path d="M 2088 376.02 
+L 2143.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_127">
+    <path d="M 2088 320.22 
+L 2143.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_128">
+    <path d="M 2143.8 376.02 
+L 2199.6 376.02 
+L 2199.6 320.22 
+L 2143.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pe61c5014a0)">
+    <image height="56.16" id="image20d14916ec" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2143.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPJJREFUeJzt2kEKwjAARcFEvP+RjZtuFfpUQmUGuiwtjw/tInOMsQan3Xa/wFUJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJF20J9ziuK7O46L7joXMdp2fnPHXfWp+fup0nn/mKxUVz/PHh6XcLXcfy6nIsLvrrxf2SxUXCRcJFW/7jPvWN/zlf1U18VSOLi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLnsg1E5ZGZwcgAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_15"/>
+   <g id="matplotlib.axis_16"/>
+   <g id="patch_129">
+    <path d="M 2143.8 376.02 
+L 2143.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_130">
+    <path d="M 2199.6 376.02 
+L 2199.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_131">
+    <path d="M 2143.8 376.02 
+L 2199.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_132">
+    <path d="M 2143.8 320.22 
+L 2199.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="patch_133">
+    <path d="M 2199.6 376.02 
+L 2255.4 376.02 
+L 2255.4 320.22 
+L 2199.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p6aedce4ad8)">
+    <image height="56.16" id="image494e72ff11" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2199.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQFJREFUeJzt2sGKwjAARdFkmP//ZDObrgYEc6sU9RzoslQuD8wic4yxBtt+rv4B70q4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi46JJwt+N5ZxYX/V7x0bmO27Nzbr231vlbt3Pzm/dYXDTHB1+efmSh61jg7oIsLvroxb2SxUXCRcJFl5zjznrGee6eR895Fhd97b/q/9XunucsLvraxZ1lcZFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXDRH/rSF5Sx3/3WAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_17"/>
+   <g id="matplotlib.axis_18"/>
+   <g id="patch_134">
+    <path d="M 2199.6 376.02 
+L 2199.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_135">
+    <path d="M 2255.4 376.02 
+L 2255.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_136">
+    <path d="M 2199.6 376.02 
+L 2255.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_137">
+    <path d="M 2199.6 320.22 
+L 2255.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="patch_138">
+    <path d="M 2255.4 376.02 
+L 2311.2 376.02 
+L 2311.2 320.22 
+L 2255.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p6073705e7a)">
+    <image height="56.16" id="image9c4e18d98c" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2255.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQBJREFUeJzt2sGKgzAARdGkzP9/8qQbt4JeZxDbc8ClWC4PmkXmGGMNTnvd/QOeSrhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLjolnC/2/NkFhf93PHRubbbs3Oeem+t67du58lv7rG4aI4Pvjx9ZqFrW+LRJVlc9NGL+08WFwkXCRfdco676i/Oc3uOnvMsLvraf9W91R49z1lc9LWLu8riIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4aI36qIXlFoHf58AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_19"/>
+   <g id="matplotlib.axis_20"/>
+   <g id="patch_139">
+    <path d="M 2255.4 376.02 
+L 2255.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_140">
+    <path d="M 2311.2 376.02 
+L 2311.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_141">
+    <path d="M 2255.4 376.02 
+L 2311.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_142">
+    <path d="M 2255.4 320.22 
+L 2311.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_11">
+   <g id="patch_143">
+    <path d="M 2311.2 376.02 
+L 2367 376.02 
+L 2367 320.22 
+L 2311.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p17732e56d9)">
+    <image height="56.16" id="image15975aafc7" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2311.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQZJREFUeJzt2sGKwjAARdFE5v8/eeKms5ROb4VSPQdcSuXyqFlkjjHW4LDH1T/groSLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLLgn3u33uzOKinyseOtd2e3bOQ99b6/yt23nwma9YXDTHB1+ePrPQvWVaXPTRizvib51rW9reoiwusrjI4qJLznFnveM898p/z3kWF33tO25vtXv/rhYXfe3izrK4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuOgJQIUbksTH2r4AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_21"/>
+   <g id="matplotlib.axis_22"/>
+   <g id="patch_144">
+    <path d="M 2311.2 376.02 
+L 2311.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_145">
+    <path d="M 2367 376.02 
+L 2367 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_146">
+    <path d="M 2311.2 376.02 
+L 2367 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_147">
+    <path d="M 2311.2 320.22 
+L 2367 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_12">
+   <g id="patch_148">
+    <path d="M 2367 376.02 
+L 2422.8 376.02 
+L 2422.8 320.22 
+L 2367 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc2516be1ca)">
+    <image height="56.16" id="image9b577edcc5" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2367" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQZJREFUeJzt2sGKwjAARdFE/P9PNm46y6K9HSjqOeBSKpdHzSJzjLEGh92u/gGfSrhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLjoknCP7fPJLC66X/HQubbbs3Me+t5a52/dzoPP3GNx0RxffHn6zEJfLdPioq9e3BF/61zb0l4tyuIii4ssLrrkHHfWf5zn9rx7zrO46Gffce+udu9f1uKin13cWRYXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0BOG0bkmDMlV0AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_23"/>
+   <g id="matplotlib.axis_24"/>
+   <g id="patch_149">
+    <path d="M 2367 376.02 
+L 2367 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_150">
+    <path d="M 2422.8 376.02 
+L 2422.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_151">
+    <path d="M 2367 376.02 
+L 2422.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_152">
+    <path d="M 2367 320.22 
+L 2422.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_13">
+   <g id="patch_153">
+    <path d="M 2422.8 376.02 
+L 2478.6 376.02 
+L 2478.6 320.22 
+L 2422.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p7e39936ed0)">
+    <image height="56.16" id="image1cd7a7e2c6" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2422.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQVJREFUeJzt2sGKwjAARdFk8P8/2cym24C9FYp6DriUlsujZJE5xliD0/7ufoFPJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFx0S7jn8ftkFhc97njoXMft2TlP/W+t67du58ln7lhcNMcXX56+stB1LHO3LIuLvnpxZ+zWufsmWlxkcZHFRbec4656x3lu59VznsVFP/uNe3W1u/OcxUU/u7irLC4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIu+geiWxuSrOiORQAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_25"/>
+   <g id="matplotlib.axis_26"/>
+   <g id="patch_154">
+    <path d="M 2422.8 376.02 
+L 2422.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_155">
+    <path d="M 2478.6 376.02 
+L 2478.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_156">
+    <path d="M 2422.8 376.02 
+L 2478.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_157">
+    <path d="M 2422.8 320.22 
+L 2478.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_14">
+   <g id="patch_158">
+    <path d="M 2478.6 376.02 
+L 2534.4 376.02 
+L 2534.4 320.22 
+L 2478.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p08393d6b30)">
+    <image height="56.16" id="image899b48fc1c" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2478.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_27"/>
+   <g id="matplotlib.axis_28"/>
+   <g id="patch_159">
+    <path d="M 2478.6 376.02 
+L 2478.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_160">
+    <path d="M 2534.4 376.02 
+L 2534.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_161">
+    <path d="M 2478.6 376.02 
+L 2534.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_162">
+    <path d="M 2478.6 320.22 
+L 2534.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_15">
+   <g id="patch_163">
+    <path d="M 2534.4 376.02 
+L 2590.2 376.02 
+L 2590.2 320.22 
+L 2534.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p5ae599831c)">
+    <image height="56.16" id="imagecbdd2b7610" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2534.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOJJREFUeJzt2rENwzAMAEEqyP4jRynsBfKNI+CuUWnhzYrQmpk9/Oz19AVOJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0fuKje19vGfdaM3Pm3zvxzn9hjaesiYmLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEix7ZAH/uc92b4HVvgk9i4iIb4MjERcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkVfeM0Km3POG6UAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_29"/>
+   <g id="matplotlib.axis_30"/>
+   <g id="patch_164">
+    <path d="M 2534.4 376.02 
+L 2534.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_165">
+    <path d="M 2590.2 376.02 
+L 2590.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_166">
+    <path d="M 2534.4 376.02 
+L 2590.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_167">
+    <path d="M 2534.4 320.22 
+L 2590.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_16">
+   <g id="patch_168">
+    <path d="M 2590.2 376.02 
+L 2646 376.02 
+L 2646 320.22 
+L 2590.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pb4f3a1acc3)">
+    <image height="56.16" id="image82cdef1e1f" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2590.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAORJREFUeJzt2jEOAjEMAEEH8f8nEwquoWQLINJMk/KiPVdW1szs4WO3X1/gVMJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJF9198dO/XW8a91syc+fdOvPNfWOMpa2LiIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4aKvboAf17n2+wpwXZvgk5i4yAY4MnGRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFw0ROQtQqbfHlfJwAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_31"/>
+   <g id="matplotlib.axis_32"/>
+   <g id="patch_169">
+    <path d="M 2590.2 376.02 
+L 2590.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_170">
+    <path d="M 2646 376.02 
+L 2646 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_171">
+    <path d="M 2590.2 376.02 
+L 2646 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_172">
+    <path d="M 2590.2 320.22 
+L 2646 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_17">
+   <g id="patch_173">
+    <path d="M 2646 376.02 
+L 2701.8 376.02 
+L 2701.8 320.22 
+L 2646 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p95b4a133c3)">
+    <image height="56.16" id="imagec96127e16d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2646" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAO5JREFUeJzt2jEOwjAQAMEz4v9PJjRpgIotApZmGpexNledvGbmGL52+/UFdiVcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcdP/FR4/j9S3jsdbM7PUXd7rrX1njKWti4iLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4aJL9nGP81znHm6d+7edmbjokn3c+8b34xIbTqCJi2yAIxMXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0Bl00Omd6saxwAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_33"/>
+   <g id="matplotlib.axis_34"/>
+   <g id="patch_174">
+    <path d="M 2646 376.02 
+L 2646 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_175">
+    <path d="M 2701.8 376.02 
+L 2701.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_176">
+    <path d="M 2646 376.02 
+L 2701.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_177">
+    <path d="M 2646 320.22 
+L 2701.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_18">
+   <g id="patch_178">
+    <path d="M 2701.8 376.02 
+L 2757.6 376.02 
+L 2757.6 320.22 
+L 2701.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p2ce45ac9f0)">
+    <image height="56.16" id="image08135c6de4" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2701.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAO9JREFUeJzt2jEKAjEUANFEvP+Rjc1iIVo4oGvgvSblhtlffTLHGGvwscvZF9iVcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcNH1jI+u9fot45pzjLHH39zhjn9pDk9ZExMXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXfXUfdzvO+bR/m8febWcmLvrJPu7dxvdxiQ0n0MRFNsCRiYuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SL7qcdDplIrd8xAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_35"/>
+   <g id="matplotlib.axis_36"/>
+   <g id="patch_179">
+    <path d="M 2701.8 376.02 
+L 2701.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_180">
+    <path d="M 2757.6 376.02 
+L 2757.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_181">
+    <path d="M 2701.8 376.02 
+L 2757.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_182">
+    <path d="M 2701.8 320.22 
+L 2757.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_19">
+   <g id="patch_183">
+    <path d="M 2757.6 376.02 
+L 2813.4 376.02 
+L 2813.4 320.22 
+L 2757.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p1372ddc4a7)">
+    <image height="56.16" id="image15c286c590" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2757.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAO5JREFUeJzt2kEKwjAUANFEvP+RjZtuVRyobeU9yLph+lefzDHGGnztdvQFrkq4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi46H7ER9d6/5ZxzTnGOPdfPfPdTm0OT1kTExcJFwkXCRcJFwkXCRcJFwkXCRcJF+0a7rGdf2Tiol23I6/2bnPbt12ZiYt+so/7tPG94gSauMgGODJxkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcNETEn8Rkd5nmZ8AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_37"/>
+   <g id="matplotlib.axis_38"/>
+   <g id="patch_184">
+    <path d="M 2757.6 376.02 
+L 2757.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_185">
+    <path d="M 2813.4 376.02 
+L 2813.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_186">
+    <path d="M 2757.6 376.02 
+L 2813.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_187">
+    <path d="M 2757.6 320.22 
+L 2813.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_20">
+   <g id="patch_188">
+    <path d="M 2813.4 376.02 
+L 2869.2 376.02 
+L 2869.2 320.22 
+L 2813.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p434c08aa6d)">
+    <image height="56.16" id="image85cafd022e" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2813.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPRJREFUeJzt2rEOgkAURcFd4/9/smtDq8aTIGBmGkrJ8VU3zDHGGnztdvQLXJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFw0f2IH13r/beMa84xxrn/1TO/26nN4VPWxMVFwkXCRcJFwkXCRcJFwkXCRcJFwkW7rCOP7Tm3FWRua8c/cXHRruvIq93tHy7QxUU/2eM+Lb5XvEAXF1mAIxcXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0BiX8Sl6Y/ZIwAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_39"/>
+   <g id="matplotlib.axis_40"/>
+   <g id="patch_189">
+    <path d="M 2813.4 376.02 
+L 2813.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_190">
+    <path d="M 2869.2 376.02 
+L 2869.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_191">
+    <path d="M 2813.4 376.02 
+L 2869.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_192">
+    <path d="M 2813.4 320.22 
+L 2869.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_21">
+   <g id="patch_193">
+    <path d="M 2869.2 376.02 
+L 2925 376.02 
+L 2925 320.22 
+L 2869.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p0651cd6738)">
+    <image height="56.16" id="imagef7f8c62b92" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2869.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQFJREFUeJzt2kEKwjAARcFEvP+RrRvdCCKOVFN5A10bnn/T0DnG2Ebedvr1AY6qcKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocOj8ix/dtve+ZZxz7nQS1+LQHAt+ynpf5HZb2or/7opnOoQlF3cELQ4VDhUOFQ4VDhUOFQ7tEu5ye/5Zi0O7vDk83n6seLvxqRaHdn1XfXbv9g8LbHHoK7cjr258j7jAFoe6j0MtDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ5dAZERGY04ZxfXAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_41"/>
+   <g id="matplotlib.axis_42"/>
+   <g id="patch_194">
+    <path d="M 2869.2 376.02 
+L 2869.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_195">
+    <path d="M 2925 376.02 
+L 2925 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_196">
+    <path d="M 2869.2 376.02 
+L 2925 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_197">
+    <path d="M 2869.2 320.22 
+L 2925 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_22">
+   <g id="patch_198">
+    <path d="M 2925 376.02 
+L 2980.8 376.02 
+L 2980.8 320.22 
+L 2925 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p7d9c7126f0)">
+    <image height="56.16" id="image7874cf0c86" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2925" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQxJREFUeJzt2kGKwkAARcFumfsf2bjRjSBikYwdfAWubZ4fTELmGGMb+djl2wc4q8KhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhv2986bZ99i7jnPOgk7gWh+ZY8FXWV4tcaXktDi25uIfH8rb70lb6lVc6y6ksvbiVtThUOFQ4tGu46/3zC1oc2vVf9fmKf6Ur/b21OHTIddwvLK/FoUPvHM7wlEO1OPQv96rvnviecYEtDvV0BLU4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOHQDD7IhiVkDQFcAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_43"/>
+   <g id="matplotlib.axis_44"/>
+   <g id="patch_199">
+    <path d="M 2925 376.02 
+L 2925 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_200">
+    <path d="M 2980.8 376.02 
+L 2980.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_201">
+    <path d="M 2925 376.02 
+L 2980.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_202">
+    <path d="M 2925 320.22 
+L 2980.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_23">
+   <g id="patch_203">
+    <path d="M 2980.8 376.02 
+L 3036.6 376.02 
+L 3036.6 320.22 
+L 2980.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p70f3ee3aa6)">
+    <image height="56.16" id="imageb21329a267" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="2980.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQxJREFUeJzt2kGKwkAARcFumfsf2bjRjSBikYwdfAWubZ4fTELmGGMb+djl2wc4q8KhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhv2986bZ99i7jnPOgk7gWh+ZY8FXWV4tcaXktDi25uIfH8rb70lb6lVc6y6ksvbiVtThUOFQ4tGu46/3zC1oc2vVf9fmKf6Ur/b21OHTIddwvLK/FoUPvHM7wlEO1OPQv96rvnviecYEtDvV0BLU4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOHQDD7IhiVkDQFcAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_45"/>
+   <g id="matplotlib.axis_46"/>
+   <g id="patch_204">
+    <path d="M 2980.8 376.02 
+L 2980.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_205">
+    <path d="M 3036.6 376.02 
+L 3036.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_206">
+    <path d="M 2980.8 376.02 
+L 3036.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_207">
+    <path d="M 2980.8 320.22 
+L 3036.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_24">
+   <g id="patch_208">
+    <path d="M 3036.6 376.02 
+L 3092.4 376.02 
+L 3092.4 320.22 
+L 3036.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc1c712245c)">
+    <image height="56.16" id="image5df50e3705" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3036.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASFJREFUeJzt2sEKwjAQBuFEfP9Hdr00F0EkY7bd0PkuHq3jD23E3lqLpmmPqy9gV4aDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhoOcVbxox91/G3nvSlXAuDuqt4F9Zvy2y0vJcHFRycUPl5bk4qPTihrG8OJZW4duucA1bWrq41/F6h2/jDp8xxdKTQx93wQJ3vWwuDkoJFxHT59HduDgo5Tnuc20VnvRXc3FQ6smh8lnzXy4OOuWs+usOu+MCXRy0xa8jFbk4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHPQGrLwoikBpE5oAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_47"/>
+   <g id="matplotlib.axis_48"/>
+   <g id="patch_209">
+    <path d="M 3036.6 376.02 
+L 3036.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_210">
+    <path d="M 3092.4 376.02 
+L 3092.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_211">
+    <path d="M 3036.6 376.02 
+L 3092.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_212">
+    <path d="M 3036.6 320.22 
+L 3092.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_25">
+   <g id="patch_213">
+    <path d="M 3092.4 376.02 
+L 3148.2 376.02 
+L 3148.2 320.22 
+L 3092.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p581fccdcbd)">
+    <image height="56.16" id="image7f0d07f7f3" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3092.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASFJREFUeJzt2kEKAjEQBdG0eP8j227MRhSZSmI6UA9cO5QfnQxGay2bLrvtvoBTGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaD7jveNPPafxkjYtGVcC4Oilbwr6zfFllpeS4OKrm4rvLyXBw0Ndzj9ZolIkqs6xMXB029j4v+nTR5JX11M9c8ysVBW04OVKVPudK1HGVJuMy8fB49jYuDlpwc3tdW9V5shIuDlp5VK581R7k46C9PR379wp64QBcHlX4eV5mLgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0FP2d8klQKq15QAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_49"/>
+   <g id="matplotlib.axis_50"/>
+   <g id="patch_214">
+    <path d="M 3092.4 376.02 
+L 3092.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_215">
+    <path d="M 3148.2 376.02 
+L 3148.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_216">
+    <path d="M 3092.4 376.02 
+L 3148.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_217">
+    <path d="M 3092.4 320.22 
+L 3148.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_26">
+   <g id="patch_218">
+    <path d="M 3148.2 376.02 
+L 3204 376.02 
+L 3204 320.22 
+L 3148.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p913b4f75a3)">
+    <image height="56.16" id="image2c39648086" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3148.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAR9JREFUeJzt2sFKw0AARdGM+P+fbNyYTVEkx4mZ0nug64bLI52Ejm3b9i2nvd19Ac+qcKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocOj9ji/d93P/ZRxjXHQlrsWhsS34V9afFrnS8locWnJxh5WX1+LQ1HAfX59ZxhhLrOs7LQ5NPceN4540eSXH6s6e/67U4tAtTw5qX+h+1+LQ1HPc4z1o1V/EGVocuuTJ4RWW1+LQpc+qKz9r/lWLQ//yduS3E/8zLrDFoaXfx62sxaHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhT9BlJZf6HCrBAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_51"/>
+   <g id="matplotlib.axis_52"/>
+   <g id="patch_219">
+    <path d="M 3148.2 376.02 
+L 3148.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_220">
+    <path d="M 3204 376.02 
+L 3204 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_221">
+    <path d="M 3148.2 376.02 
+L 3204 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_222">
+    <path d="M 3148.2 320.22 
+L 3204 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_27">
+   <g id="patch_223">
+    <path d="M 3204 376.02 
+L 3259.8 376.02 
+L 3259.8 320.22 
+L 3204 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pcb6efd8fbc)">
+    <image height="56.16" id="imagef3f09d9332" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3204" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASNJREFUeJzt2sFqg0AARVGn9P8/OXZToQRK8XRMRrhnk2Xk5qFRHNu27VtO+3j3AdxV4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4dDnO75038+9yzjGuOhIXItDY1vwVdbfFrnS8locmrq4x/fnrF9j5eW1ODT1qjqOhUxaxLGss1fhV2hx6BbhxhhLnNd+ukW4FRUOFQ5dcq96XAVnn5f2hc5zLQ5dcq/6/L9rtSviDC0OXfp0ZOV7zf9qceglz+P+ute84wJbHFryCfAdtDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ49AVSaSOd7rMuNgAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_53"/>
+   <g id="matplotlib.axis_54"/>
+   <g id="patch_224">
+    <path d="M 3204 376.02 
+L 3204 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_225">
+    <path d="M 3259.8 376.02 
+L 3259.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_226">
+    <path d="M 3204 376.02 
+L 3259.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_227">
+    <path d="M 3204 320.22 
+L 3259.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_28">
+   <g id="patch_228">
+    <path d="M 3259.8 376.02 
+L 3315.6 376.02 
+L 3315.6 320.22 
+L 3259.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p5df97ce33c)">
+    <image height="56.16" id="image23a6e4e5ef" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3259.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASRJREFUeJzt2kEKwkAQBdFp8f5Htt0kIIJIKjNJN9TbuDRUPg4Jxhgjhw573H0BXRkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGg553fGnmsf8yRsSiK+FcHBSj4F9Zfy2y0vJcHDR1cftSclvG2btSeXkuDlpyqs66G/uyjp7CV3BxUItwEVHid+1Ti3AVGQ4yHLQkXGaWPAlncnHQkmfV77XNOhFf22eFu13hGlpa+nak8rPmWS4OuuR93L8TtuMCXRxU8g1wBy4OMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMB70BXl8nlY0TkJsAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_55"/>
+   <g id="matplotlib.axis_56"/>
+   <g id="patch_229">
+    <path d="M 3259.8 376.02 
+L 3259.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_230">
+    <path d="M 3315.6 376.02 
+L 3315.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_231">
+    <path d="M 3259.8 376.02 
+L 3315.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_232">
+    <path d="M 3259.8 320.22 
+L 3315.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_29">
+   <g id="patch_233">
+    <path d="M 3315.6 376.02 
+L 3371.4 376.02 
+L 3371.4 320.22 
+L 3315.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pe9c8fb559f)">
+    <image height="56.16" id="image04216984b9" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3315.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASdJREFUeJzt2s0KwjAUBtFc8f0fuXHTgBSkZPLTROZsuhGV8cOoGCmlnFTt9fQT2JXhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOOj9xIPmXPdfxogY9Ew4FwdFGvBX1uO80lfl1yJXWp6Lg7ou7rqU1oWsvDwXBw05VXstotxP7Sk8g4uDtggXEUu8r33bItyKDAcZDhoSLue85EnYk4uDun6Ou37uKtfWE/G4v8l0Lg4a8utIsfJ3zVYuDhq6uOLuhN1xgS4OmrK4f+TiIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcNAHEYQpmCD/4gcAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_57"/>
+   <g id="matplotlib.axis_58"/>
+   <g id="patch_234">
+    <path d="M 3315.6 376.02 
+L 3315.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_235">
+    <path d="M 3371.4 376.02 
+L 3371.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_236">
+    <path d="M 3315.6 376.02 
+L 3371.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_237">
+    <path d="M 3315.6 320.22 
+L 3371.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_30">
+   <g id="patch_238">
+    <path d="M 3371.4 376.02 
+L 3427.2 376.02 
+L 3427.2 320.22 
+L 3371.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p9b8dfd944e)">
+    <image height="56.16" id="imagee2e2a3aa20" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3371.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASxJREFUeJzt2tEKwjAQBdGs+P+fbHxpRATRTLN1K3OexZbxYig0Wmu9adrl1zdwVoaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhoOsvLtr73LuMEZF0J5yLg6IlvMo6FtW3pcz+Ou8WWWl5Lg5aurjXpexdSOXluTgo5VRdtYjxPbOn8BFcHHSKcBFR4n/t2SnCVWQ4yHBQSrjee8mTcCUXB6U+qz4usvgJosIJ6+KglMUNe581b+Pz2/dUWNrg4qDUxQ2fTthKS/qWi4MOWdw/cnGQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ46A7ADC+WdWqRigAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_59"/>
+   <g id="matplotlib.axis_60"/>
+   <g id="patch_239">
+    <path d="M 3371.4 376.02 
+L 3371.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_240">
+    <path d="M 3427.2 376.02 
+L 3427.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_241">
+    <path d="M 3371.4 376.02 
+L 3427.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_242">
+    <path d="M 3371.4 320.22 
+L 3427.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_31">
+   <g id="patch_243">
+    <path d="M 3427.2 376.02 
+L 3483 376.02 
+L 3483 320.22 
+L 3427.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p24153b038e)">
+    <image height="56.16" id="image1ccf810a21" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3427.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAS5JREFUeJzt2tEKwjAQBdGs+P+fbHxpRAoiGbPtVuY8CloZL4ZCo7XWm6bdzv4CV2U4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDrqfcdHe555ljIikb8K5OChawqOsY1F9W8rsr/NpkZWW5+KgpYvbL+XXhVRenouDUk7VVYsYnzN7Ch/BxUGXCBcRJf7X3l0iXEWGgwwHpYTrvZc8CVdycVDqverrIovvICqcsC4OSlncQO81K9+jDi4OSl3c8O2E3S/pMV7f3ldpaYOLgw5Z3D9ycZDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjoCSSCMpao+F/LAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_61"/>
+   <g id="matplotlib.axis_62"/>
+   <g id="patch_244">
+    <path d="M 3427.2 376.02 
+L 3427.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_245">
+    <path d="M 3483 376.02 
+L 3483 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_246">
+    <path d="M 3427.2 376.02 
+L 3483 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_247">
+    <path d="M 3427.2 320.22 
+L 3483 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_32">
+   <g id="patch_248">
+    <path d="M 3483 376.02 
+L 3538.8 376.02 
+L 3538.8 320.22 
+L 3483 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p44eaf67734)">
+    <image height="56.16" id="image02701489a9" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3483" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAS9JREFUeJzt2tEKwjAQBdFd8f8/2figQSlI2zGpW5nzpmCQ8dJSMCOihXa7/PoLnJXhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOOg68/DWHv9ZbJkR8fqV+vtb5fPzlbg4KGPCX1mXi9q7mE+LrLQ8FwcNXdy3S1s7b9S5I7g4aMpdddQi+jl778JHcHHQKcJlZonr2rtThKvIcJDhoCnhWmsl74QjuTio5LPq7PNGcHHQlMV19Fmz8jNq5+KgqYvr1u6wfUm3/rrgNW3JxUGHLO4fuTjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcdAek9DWWNbKDYgAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_63"/>
+   <g id="matplotlib.axis_64"/>
+   <g id="patch_249">
+    <path d="M 3483 376.02 
+L 3483 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_250">
+    <path d="M 3538.8 376.02 
+L 3538.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_251">
+    <path d="M 3483 376.02 
+L 3538.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_252">
+    <path d="M 3483 320.22 
+L 3538.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_33">
+   <g id="patch_253">
+    <path d="M 3538.8 376.02 
+L 3594.6 376.02 
+L 3594.6 320.22 
+L 3538.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p3226902d15)">
+    <image height="56.16" id="imaged2d73c754e" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3538.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASxJREFUeJzt2tEKwjAQBdFd8f9/OT7YoAhSOyZ1I3MeBYOMF0ulGREtdNjl1x9gVYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhoOvMw1u7P7PYMiPi8S311z+V2/srcXFQxoRHWV8XdXQx7xZZaXkuDhq6uG+XtnfeqHNHcHHQlKvqqEX0c45ehc/g4qAlwmVmid+1Z0uEq8hwkOGgKeFaayWvhCO5OKjkvers80ZwcdCUxXX0XrPyPWrn4qCpi+v2rrD9H+JcYGmdi4NOWdw/cnGQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ46Aa83DWWjUDpwAAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_65"/>
+   <g id="matplotlib.axis_66"/>
+   <g id="patch_254">
+    <path d="M 3538.8 376.02 
+L 3538.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_255">
+    <path d="M 3594.6 376.02 
+L 3594.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_256">
+    <path d="M 3538.8 376.02 
+L 3594.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_257">
+    <path d="M 3538.8 320.22 
+L 3594.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_34">
+   <g id="patch_258">
+    <path d="M 3594.6 376.02 
+L 3650.4 376.02 
+L 3650.4 320.22 
+L 3594.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p0e70cd4496)">
+    <image height="56.16" id="imageadbb3715b6" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3594.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_67"/>
+   <g id="matplotlib.axis_68"/>
+   <g id="patch_259">
+    <path d="M 3594.6 376.02 
+L 3594.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_260">
+    <path d="M 3650.4 376.02 
+L 3650.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_261">
+    <path d="M 3594.6 376.02 
+L 3650.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_262">
+    <path d="M 3594.6 320.22 
+L 3650.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_35">
+   <g id="patch_263">
+    <path d="M 3650.4 376.02 
+L 3706.2 376.02 
+L 3706.2 320.22 
+L 3650.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc0b04998c6)">
+    <image height="56.16" id="image3047784a3d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3650.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAMhJREFUeJzt2jEKgEAMAMGc/3+z2vgBt1CUGUgflpRZM3MMt21vL/BVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkWPhNuv+RMXF63xypq4uEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLjoBADBBJW6g4K+AAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_69"/>
+   <g id="matplotlib.axis_70"/>
+   <g id="patch_264">
+    <path d="M 3650.4 376.02 
+L 3650.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_265">
+    <path d="M 3706.2 376.02 
+L 3706.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_266">
+    <path d="M 3650.4 376.02 
+L 3706.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_267">
+    <path d="M 3650.4 320.22 
+L 3706.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_36">
+   <g id="patch_268">
+    <path d="M 3706.2 376.02 
+L 3762 376.02 
+L 3762 320.22 
+L 3706.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p992636f10c)">
+    <image height="56.16" id="imagec348fd78a0" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3706.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_71"/>
+   <g id="matplotlib.axis_72"/>
+   <g id="patch_269">
+    <path d="M 3706.2 376.02 
+L 3706.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_270">
+    <path d="M 3762 376.02 
+L 3762 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_271">
+    <path d="M 3706.2 376.02 
+L 3762 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_272">
+    <path d="M 3706.2 320.22 
+L 3762 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_37">
+   <g id="patch_273">
+    <path d="M 3762 376.02 
+L 3817.8 376.02 
+L 3817.8 320.22 
+L 3762 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p245dfd961e)">
+    <image height="56.16" id="imagec73fa05db4" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3762" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAANJJREFUeJzt28EJw0AMAEE5pP+SfanBSw5jPFOAEIu+OmZmDZd97l7gqYSLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLXhFurf9/JLwi3A7CRcJF37sX2OncONvFRcd4gktcXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRc9AM/nwaWTqsIWgAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_73"/>
+   <g id="matplotlib.axis_74"/>
+   <g id="patch_274">
+    <path d="M 3762 376.02 
+L 3762 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_275">
+    <path d="M 3817.8 376.02 
+L 3817.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_276">
+    <path d="M 3762 376.02 
+L 3817.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_277">
+    <path d="M 3762 320.22 
+L 3817.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_38">
+   <g id="patch_278">
+    <path d="M 3817.8 376.02 
+L 3873.6 376.02 
+L 3873.6 320.22 
+L 3817.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p9007516a9e)">
+    <image height="56.16" id="image3a3b06b0d2" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3817.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAN9JREFUeJzt2zEOwjAQAEEb8f8nY6o0dKxiRZCZzpVPq5M7zzHGGnztcfUAv0q4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi46Bbh1jr/R8Itwu0gXCRc9Lx6gJ12vG0HGxf95ca9Ps5zztPvsHHRHL5dJjYuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLnoDhLIJmHDBpsEAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_75"/>
+   <g id="matplotlib.axis_76"/>
+   <g id="patch_279">
+    <path d="M 3817.8 376.02 
+L 3817.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_280">
+    <path d="M 3873.6 376.02 
+L 3873.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_281">
+    <path d="M 3817.8 376.02 
+L 3873.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_282">
+    <path d="M 3817.8 320.22 
+L 3873.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_39">
+   <g id="patch_283">
+    <path d="M 3873.6 376.02 
+L 3929.4 376.02 
+L 3929.4 320.22 
+L 3873.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p3e48b40849)">
+    <image height="56.16" id="imageccc9d3bb4d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3873.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOVJREFUeJzt2zEOgzAABEE7yv+fHFLR0GWFhQIznSus1YnOc4yxDX72uvoC/0q4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi46BHhtu38FwmPCLeCcJFw0fvqC6y04t+2s7jolos7Lm3Oefo3LC661eI+h/OKpe0sLprDQ9/E4iLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4aIvhngMmlu8lWwAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_77"/>
+   <g id="matplotlib.axis_78"/>
+   <g id="patch_284">
+    <path d="M 3873.6 376.02 
+L 3873.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_285">
+    <path d="M 3929.4 376.02 
+L 3929.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_286">
+    <path d="M 3873.6 376.02 
+L 3929.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_287">
+    <path d="M 3873.6 320.22 
+L 3929.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_40">
+   <g id="patch_288">
+    <path d="M 3929.4 376.02 
+L 3985.2 376.02 
+L 3985.2 320.22 
+L 3929.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc518372585)">
+    <image height="56.16" id="imagedb01aaa2a7" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3929.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOpJREFUeJzt27EKwjAARdFE/P9Pti52ERy8NEjtOUvHhssjW+YYYxt87fbrA5yVcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcNElwm3b8S8SLhFuBeEi4aL7rw+w0oq7bWdx0V8u7n1pc87D/2Fx0akX93h954e7bMXSdhYXzeGhb2JxkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFw0RO2jw6ZqR6hzwAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_79"/>
+   <g id="matplotlib.axis_80"/>
+   <g id="patch_289">
+    <path d="M 3929.4 376.02 
+L 3929.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_290">
+    <path d="M 3985.2 376.02 
+L 3985.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_291">
+    <path d="M 3929.4 376.02 
+L 3985.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_292">
+    <path d="M 3929.4 320.22 
+L 3985.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_41">
+   <g id="patch_293">
+    <path d="M 3985.2 376.02 
+L 4041 376.02 
+L 4041 320.22 
+L 3985.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p81dfeefc16)">
+    <image height="56.16" id="image056eb8436d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="3985.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPJJREFUeJzt27EKgzAARdGk9P8/uXbRoS6lF0Wk5ywOLuHyyJY5xlgGP3tcfYC7Ei4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi76i3DLcvyLhL8IdwbhIuGi59UHONMZd9vG4qJbLu61fue6qDnnx//90vb/j2Bx0Rw3fnb57Q47Y2kbi4tuvbgrWVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0BvPrEpXJEZf9AAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_81"/>
+   <g id="matplotlib.axis_82"/>
+   <g id="patch_294">
+    <path d="M 3985.2 376.02 
+L 3985.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_295">
+    <path d="M 4041 376.02 
+L 4041 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_296">
+    <path d="M 3985.2 376.02 
+L 4041 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_297">
+    <path d="M 3985.2 320.22 
+L 4041 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_42">
+   <g id="patch_298">
+    <path d="M 4041 376.02 
+L 4096.8 376.02 
+L 4096.8 320.22 
+L 4041 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p86eaa008b6)">
+    <image height="56.16" id="image06c34e7754" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4041" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPlJREFUeJzt28EKgkAARdGZ6P8/OdvYRojskoh0zsaNglwes5s5xlgGX7ud/QNXJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0F+GW5fc3Ev4i3BGEi4SL7mf/wB6P9TnXs2rOueu7I862F4uL5rjQJbh3C9oucPve3oV+w+KiSy1u69MZdsTSXiwuuvTizmRxkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFw0RM4DBaRQzC8MgAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_83"/>
+   <g id="matplotlib.axis_84"/>
+   <g id="patch_299">
+    <path d="M 4041 376.02 
+L 4041 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_300">
+    <path d="M 4096.8 376.02 
+L 4096.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_301">
+    <path d="M 4041 376.02 
+L 4096.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_302">
+    <path d="M 4041 320.22 
+L 4096.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_43">
+   <g id="patch_303">
+    <path d="M 4096.8 376.02 
+L 4152.6 376.02 
+L 4152.6 320.22 
+L 4096.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p3b8667c00a)">
+    <image height="56.16" id="image10cba66632" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4096.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQNJREFUeJzt2zEOgkAARcFd4/2PLDbSkKjxRYLEmcaGYvP4WSvmGGMZfOxy9AHOSrhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLjoL8Ity/e/SPiLcHu4Hn2AV26P3/lYzJzzuMNsWFz004tb3+p6Qy0fLm+Pu21lcdEcJ/oI7tmCtgvcPrfH3Whx0akWt/XuDtvzX9jiolMv7kgWFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJF90BsfQalD7QTfIAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_85"/>
+   <g id="matplotlib.axis_86"/>
+   <g id="patch_304">
+    <path d="M 4096.8 376.02 
+L 4096.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_305">
+    <path d="M 4152.6 376.02 
+L 4152.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_306">
+    <path d="M 4096.8 376.02 
+L 4152.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_307">
+    <path d="M 4096.8 320.22 
+L 4152.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_44">
+   <g id="patch_308">
+    <path d="M 4152.6 376.02 
+L 4208.4 376.02 
+L 4208.4 320.22 
+L 4152.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p0af8b3fb71)">
+    <image height="56.16" id="imagec67d3ec2bd" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4152.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQhJREFUeJzt20FqwzAARUGp9z9z1U2zMZQmk4RI8Aa8tDGPj73SHGOskYd9ffoFTlU4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDi0dbjv32tHW4fb2dbh5lpjrudPE6wXPONq63A7OyLcWustq3nGEeF2NMcBR5Kua5tzPnzfvffcq8WhIxZ389d37romXegjWhw6anFX//1p37G0mxaHjl7cJ7U4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ49AOQvCOEbTXPIAAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_87"/>
+   <g id="matplotlib.axis_88"/>
+   <g id="patch_309">
+    <path d="M 4152.6 376.02 
+L 4152.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_310">
+    <path d="M 4208.4 376.02 
+L 4208.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_311">
+    <path d="M 4152.6 376.02 
+L 4208.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_312">
+    <path d="M 4152.6 320.22 
+L 4208.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_45">
+   <g id="patch_313">
+    <path d="M 4208.4 376.02 
+L 4264.2 376.02 
+L 4264.2 320.22 
+L 4208.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p539f9bb510)">
+    <image height="56.16" id="image7b4de1e36e" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4208.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARtJREFUeJzt28sKwzAMBVGp9P8/ue4mgWL6ypBgCeZAlgEzXNxNmhExQofdVh+gK8NBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwUMlwj+2prGS4Du6rD/BOju3r2sy1B/nCxUGlw40xYoya33aXDldZyXCZGXni/XbFakuG66BFuIp3XYtwFWU0+EvSvLZ/77/X9868MyNcHNZicbtP99y8JrrQI1wc1Gpxs1+/tFcsbefioNaLW8nFQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDnoCE94niUOdLO4AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_89"/>
+   <g id="matplotlib.axis_90"/>
+   <g id="patch_314">
+    <path d="M 4208.4 376.02 
+L 4208.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_315">
+    <path d="M 4264.2 376.02 
+L 4264.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_316">
+    <path d="M 4208.4 376.02 
+L 4264.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_317">
+    <path d="M 4208.4 320.22 
+L 4264.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_46">
+   <g id="patch_318">
+    <path d="M 4264.2 376.02 
+L 4320 376.02 
+L 4320 320.22 
+L 4264.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pe881a9db75)">
+    <image height="56.16" id="image1a3d17835c" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4264.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARtJREFUeJzt28sKwzAMBVGp9P8/ue4mgWL6ypBgCeZAlwUzXJxNkhExQofdVh+gK8NBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxUMtxj+1VWMlwH99UHeCfH9q5j5tqDfOHiIMNBhoNKhxtjxBg13+0uHa6ykuEyM/LEJ+oVqy0ZroMW4SredS3CVZTR4JOkeW3/3n+v/zvzzoxwcViLxe0+3XPzmuhCj3BxUKvFzX49aa9Y2s7FQa0Xt5KLgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHPQE2fMniT9Kgj0AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_91"/>
+   <g id="matplotlib.axis_92"/>
+   <g id="patch_319">
+    <path d="M 4264.2 376.02 
+L 4264.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_320">
+    <path d="M 4320 376.02 
+L 4320 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_321">
+    <path d="M 4264.2 376.02 
+L 4320 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_322">
+    <path d="M 4264.2 320.22 
+L 4320 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_47">
+   <g id="patch_323">
+    <path d="M 4320 376.02 
+L 4375.8 376.02 
+L 4375.8 320.22 
+L 4320 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p18d940c511)">
+    <image height="56.16" id="image43ff509cb2" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4320" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARtJREFUeJzt29sKwjAQBuFd8f0f2XjTggRPHVqyC/OBl0IYflKEmhExQofdVh+gK8NBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBJcM9tk9lJcN1cF99gHdybO8BZa49yBcuDjIcZDjIcJDhIMNBhoNKhxtjxBg13+0uHa6ykuEyM/LEXw1XrLZkuA5ahKt417UIV1FGg78kzWv79/57/d6Zd2aEi8NaLG736Z6b10QXeoSLg1otbvbrSXvF0nYuDmq9uJVcHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4aAnZjsniQRvXRkAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_93"/>
+   <g id="matplotlib.axis_94"/>
+   <g id="patch_324">
+    <path d="M 4320 376.02 
+L 4320 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_325">
+    <path d="M 4375.8 376.02 
+L 4375.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_326">
+    <path d="M 4320 376.02 
+L 4375.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_327">
+    <path d="M 4320 320.22 
+L 4375.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_48">
+   <g id="patch_328">
+    <path d="M 4375.8 376.02 
+L 4431.6 376.02 
+L 4431.6 320.22 
+L 4375.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc28e04d303)">
+    <image height="56.16" id="imagee09ef6b9f9" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4375.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARtJREFUeJzt29sKwjAQBuFd8f0f2XjTggRPHVqyC/OBl0IYflKEmhExQofdVh+gK8NBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcFDJcI/tU1nJcB3cVx/gnRzbWxmZaw/yhYuDDAcZDjIcZDjIcJDhIMNBhoNKhxtjxBg13+0uHa6ykuEyM/LE36lXrLZkuA5ahKt417UIV1FGg78kzWv79/57/d6Zd2aEi8NaLG736Z6b10QXeoSLg1otbvbrSXvF0nYuDmq9uJVcHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4aAnLF8niTeJRZwAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_95"/>
+   <g id="matplotlib.axis_96"/>
+   <g id="patch_329">
+    <path d="M 4375.8 376.02 
+L 4375.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_330">
+    <path d="M 4431.6 376.02 
+L 4431.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_331">
+    <path d="M 4375.8 376.02 
+L 4431.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_332">
+    <path d="M 4375.8 320.22 
+L 4431.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_49">
+   <g id="patch_333">
+    <path d="M 4431.6 376.02 
+L 4487.4 376.02 
+L 4487.4 320.22 
+L 4431.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p3d3f3a78c1)">
+    <image height="56.16" id="image90063388af" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4431.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAR5JREFUeJzt29sKwjAQBuGs+P6P7HpjQeKxQ0t2YT7wUgjDT4UUY4yRQ7tdVh+gK8NBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAeVDnd7fCoqHa6y6+oDvJM5vbGMWHOQL1wcVHJxmyi4tI2LgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDiodLjNfb0qKKB2uspLhIuLQm5EzVlsyXActwlV81rUIV1GMBn9Jmtf27/Pv+XtH3ya7OKjF4jafnnPzmuhC93BxUKvFzX790p75lszFQa0Xt5KLgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHHQHE3cojJrsKF0AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_97"/>
+   <g id="matplotlib.axis_98"/>
+   <g id="patch_334">
+    <path d="M 4431.6 376.02 
+L 4431.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_335">
+    <path d="M 4487.4 376.02 
+L 4487.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_336">
+    <path d="M 4431.6 376.02 
+L 4487.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_337">
+    <path d="M 4431.6 320.22 
+L 4487.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_50">
+   <g id="patch_338">
+    <path d="M 4487.4 376.02 
+L 4543.2 376.02 
+L 4543.2 320.22 
+L 4487.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p59126b2008)">
+    <image height="56.16" id="imageba0ad0d08d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4487.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAR5JREFUeJzt29EKwkAMBdFE/P9fji8uaEXFobUJzHkXynipsIsZERX62eXsB5jKcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQdezH+CTqud7pMqMiB7fdodnGKnl4rZLy/vSOnFxUMvFLR2Xtrg4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhoNbhqurlpKSL1uE6axkuM3c9GTlitS3DTTAiXMd33YhwHWUM+EsSvYN4/Nzep8kuDhqxuOXde267pn/ckrk4aNTitr790h55S+bioNGLO5OLgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHHQDFq8qk04zhDMAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_99"/>
+   <g id="matplotlib.axis_100"/>
+   <g id="patch_339">
+    <path d="M 4487.4 376.02 
+L 4487.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_340">
+    <path d="M 4543.2 376.02 
+L 4543.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_341">
+    <path d="M 4487.4 376.02 
+L 4543.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_342">
+    <path d="M 4487.4 320.22 
+L 4543.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_51">
+   <g id="patch_343">
+    <path d="M 4543.2 376.02 
+L 4599 376.02 
+L 4599 320.22 
+L 4543.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc029a59d08)">
+    <image height="56.16" id="image899796c585" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4543.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARxJREFUeJzt29EKwkAMBdFE/P9fji8WpFjFoXUTmPMulPFSYRczIir0s9vqB5jKcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQffVD/BJ1ft7pMqMiLXfuouDWi5uv7R8LqwTFwe1XNym49I2Lg4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDiodbiqOjyTW611uM5ahsvMU09Grlhty3ATjAjX8V03IlxHGQP+kkTvIF4/d/ZpsouDRixuc/Se26/pH7dkLg4atbi9b7+0V96SuTho9OJWcnGQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDHg6XKpN/5TLwAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_101"/>
+   <g id="matplotlib.axis_102"/>
+   <g id="patch_344">
+    <path d="M 4543.2 376.02 
+L 4543.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_345">
+    <path d="M 4599 376.02 
+L 4599 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_346">
+    <path d="M 4543.2 376.02 
+L 4599 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_347">
+    <path d="M 4543.2 320.22 
+L 4599 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_52">
+   <g id="patch_348">
+    <path d="M 4599 376.02 
+L 4654.8 376.02 
+L 4654.8 320.22 
+L 4599 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p946e24acc7)">
+    <image height="56.16" id="imagecdbc44e712" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4599" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAR1JREFUeJzt29sKwlAMBdFE/P9fji8WSkGtQy8JzHoXyrCpcA7NiKjQ3x53P8BUhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDnre/QDfVO27R6rMiLh2BS4Oarm47dLyvahOXBzUcnGLjktbuDjIcJDhIMNBhoMMBxkOMhxkOMhwkOGg1uGqaveZ3NVah+usZbjMPPRk5IzVtgw3wYhwHd91I8J1lDHgkyR6B7H+3dGnyS4OGrG4xaf33HZNV9ySuTho1OK2fv3TnnlL5uKg0Yu7k4uDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIc9AL+WCqTkSfkYwAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_103"/>
+   <g id="matplotlib.axis_104"/>
+   <g id="patch_349">
+    <path d="M 4599 376.02 
+L 4599 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_350">
+    <path d="M 4654.8 376.02 
+L 4654.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_351">
+    <path d="M 4599 376.02 
+L 4654.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_352">
+    <path d="M 4599 320.22 
+L 4654.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_53">
+   <g id="patch_353">
+    <path d="M 4654.8 376.02 
+L 4710.6 376.02 
+L 4710.6 320.22 
+L 4654.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pbea5815147)">
+    <image height="56.16" id="image93eaece57d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4654.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASRJREFUeJzt20kKwzAQBVF1yP2v3FlpowyOCw/dUG+dgCg+Ctgkxhg5tNvj7gN0ZTjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4aDn3Qf4JZO9R4qIg0/yzsVBJRe3Lm1rQfPzecHSJhcHlVzc9O9ddcWdtnJxkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQaXDZSZ+Jne20uEqKxkuIg594nHGakuG66BFuIp3XYtwFcVo8Jekve8gPn3v6KfELg5qsbjp2z23rokudA8XB7Va3Grrl/bMt18uDmq9uDu5OMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0EvNestlBGi/lcAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_105"/>
+   <g id="matplotlib.axis_106"/>
+   <g id="patch_354">
+    <path d="M 4654.8 376.02 
+L 4654.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_355">
+    <path d="M 4710.6 376.02 
+L 4710.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_356">
+    <path d="M 4654.8 376.02 
+L 4710.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_357">
+    <path d="M 4654.8 320.22 
+L 4710.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_54">
+   <g id="patch_358">
+    <path d="M 4710.6 376.02 
+L 4766.4 376.02 
+L 4766.4 320.22 
+L 4710.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p9de678839e)">
+    <image height="56.16" id="image284a0b5efb" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4710.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAATBJREFUeJzt28sKwkAQBdFp8f8/2XHjbOIrUyZON9RZioFQXBJMMFprvWnaZfUJVGU4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOGg6+oT+KR39h4pIg4+k2cuDkq5uO3Svi2ILvMXLg5Kubhh77VqfG8s7/b4/MxVuDgo9eJm/eNuOrg4yHCQ4SDDQYaDDAcZDjIcZDgodbje+5InH3ukDpdZynARcejvzjNWmzJcBSXCZbzWlQiXUbQCf0mafQfx6rijn9W5OKjE4oZ317ntmuhCZ7g4qNTitr7dac98B+HioNKLW8nFQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDroD9t8wlReQZ8gAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_107"/>
+   <g id="matplotlib.axis_108"/>
+   <g id="patch_359">
+    <path d="M 4710.6 376.02 
+L 4710.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_360">
+    <path d="M 4766.4 376.02 
+L 4766.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_361">
+    <path d="M 4710.6 376.02 
+L 4766.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_362">
+    <path d="M 4710.6 320.22 
+L 4766.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_55">
+   <g id="patch_363">
+    <path d="M 4766.4 376.02 
+L 4822.2 376.02 
+L 4822.2 320.22 
+L 4766.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p7b3a384d59)">
+    <image height="56.16" id="image57212c4298" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4766.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAATFJREFUeJzt2dGqwjAQBuGs+P6vvF4JEtHaaU02Zb77A2X4aT1JtNayabfb7AdYleEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoPusx/gm0x2jxQRJz/JOxcHlVxcv7StBdFlHuHioGgFL6SfC9r7rtq71CNcHHSpcBEx5Iva2sXCjVTyq3pU+juurksubsQaXBxkOMhwkOEgw0Glw2XmlJOPX5QOV1nJcGf/z/mP1ZYMt4IlwlV81y0RrqKSJ8A9erL7+ndnn9O5OGiJxT19es/1axpx9+DioKUW19v60nrLVdDSi5vJxUGGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ56AJ6fNJays6orAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_109"/>
+   <g id="matplotlib.axis_110"/>
+   <g id="patch_364">
+    <path d="M 4766.4 376.02 
+L 4766.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_365">
+    <path d="M 4822.2 376.02 
+L 4822.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_366">
+    <path d="M 4766.4 376.02 
+L 4822.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_367">
+    <path d="M 4766.4 320.22 
+L 4822.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_56">
+   <g id="patch_368">
+    <path d="M 4822.2 376.02 
+L 4878 376.02 
+L 4878 320.22 
+L 4822.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pd2bc163304)">
+    <image height="56.16" id="imagee775ce3fbc" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4822.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_111"/>
+   <g id="matplotlib.axis_112"/>
+   <g id="patch_369">
+    <path d="M 4822.2 376.02 
+L 4822.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_370">
+    <path d="M 4878 376.02 
+L 4878 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_371">
+    <path d="M 4822.2 376.02 
+L 4878 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_372">
+    <path d="M 4822.2 320.22 
+L 4878 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_57">
+   <g id="patch_373">
+    <path d="M 4878 376.02 
+L 4933.8 376.02 
+L 4933.8 320.22 
+L 4878 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p1fde74cadb)">
+    <image height="56.16" id="imagea27237b162" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4878" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPFJREFUeJzt2kEKgzAARcFYev8jN120HsBHg1RnwH14fESI2xhjDg57nH2AfyVcJFwkXCRcdOlwr++zwqXDrbQN33GJxUXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz7MPsMKcn9uAuW1jjDXrsLjokovbrVyFxUWuByOLi24Rbs75898hbhFuhdu/4/YVHl2QxUW3X1xlcZFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcNEbhDARjjZ5pv0AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_113"/>
+   <g id="matplotlib.axis_114"/>
+   <g id="patch_374">
+    <path d="M 4878 376.02 
+L 4878 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_375">
+    <path d="M 4933.8 376.02 
+L 4933.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_376">
+    <path d="M 4878 376.02 
+L 4933.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_377">
+    <path d="M 4878 320.22 
+L 4933.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_58">
+   <g id="patch_378">
+    <path d="M 4933.8 376.02 
+L 4989.6 376.02 
+L 4989.6 320.22 
+L 4933.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p52fe923a46)">
+    <image height="56.16" id="imagec6575c729d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4933.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPtJREFUeJzt2VsKwkAUBcEbcf9LdvzKAiwcxKRrAUNoDiGPY2bW5GOPX1/AvyocKhwqHCocunS4tdasteeh4dLhdnr++gJ2Wsex7ewWh47pzYG0OFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOHTJT+fnD5rz0/mOdbQ4dMnFnXauosWhftagFoduEW6tNa+ZeX3xzFuE2+H297hzhZ8uqMWh2y9OtThUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDj0BtjrFo8plkt0AAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_115"/>
+   <g id="matplotlib.axis_116"/>
+   <g id="patch_379">
+    <path d="M 4933.8 376.02 
+L 4933.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_380">
+    <path d="M 4989.6 376.02 
+L 4989.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_381">
+    <path d="M 4933.8 376.02 
+L 4989.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_382">
+    <path d="M 4933.8 320.22 
+L 4989.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_59">
+   <g id="patch_383">
+    <path d="M 4989.6 376.02 
+L 5045.4 376.02 
+L 5045.4 320.22 
+L 4989.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p038512dcfb)">
+    <image height="56.16" id="imageb842442db6" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="4989.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQZJREFUeJzt2UFuwjAARUG76v2PjLvKqmLBCAsRvzlAiJ6+wCRzjLFGXvbz6Rv4VoVDhUOFQ4VDtw631hpr7Tk03DrcTkeEe2y45hHhdpijfw6kxaHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCoVuHe4w9DzHHuHm4nX4/fQM7/HtBM+fbP6PFoVsu7jI3LO3S4lAva1CLQ0eEW2s9PdPpWe+IcDsc/x13nfle/QVucej4xakWhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKh/4A4HgbgmxpJBwAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_117"/>
+   <g id="matplotlib.axis_118"/>
+   <g id="patch_384">
+    <path d="M 4989.6 376.02 
+L 4989.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_385">
+    <path d="M 5045.4 376.02 
+L 5045.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_386">
+    <path d="M 4989.6 376.02 
+L 5045.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_387">
+    <path d="M 4989.6 320.22 
+L 5045.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_60">
+   <g id="patch_388">
+    <path d="M 5045.4 376.02 
+L 5101.2 376.02 
+L 5101.2 320.22 
+L 5045.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pfa7ce641cd)">
+    <image height="56.16" id="imagea0d94f9644" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5045.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARdJREFUeJzt2EEKwkAQBdEe8f5HzrjJLIyIpEgT7K4HbnRhKD4ZzYiIGTrtcfcF/CvDQYaDDAcZDiodbs4Zc+b8aCgdLlOLcBmraxEuw4gG/xy2uH4hLg5qsbgMLg4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcFDpcNv+ylA6XKbn3ReQ4eNR+RiXf4eLg0oubhkJS1tcHNTm0fk6XY9L+fb+Ly4OKn2PW95O2cN9b6zPTt4PXRzUYnEZp6uLg9qcqldzcZDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ46AX7BxuTqikRMwAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_119"/>
+   <g id="matplotlib.axis_120"/>
+   <g id="patch_389">
+    <path d="M 5045.4 376.02 
+L 5045.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_390">
+    <path d="M 5101.2 376.02 
+L 5101.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_391">
+    <path d="M 5045.4 376.02 
+L 5101.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_392">
+    <path d="M 5045.4 320.22 
+L 5101.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_61">
+   <g id="patch_393">
+    <path d="M 5101.2 376.02 
+L 5157 376.02 
+L 5157 320.22 
+L 5101.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p04bc3ca372)">
+    <image height="56.16" id="imagedf84c14276" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5101.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAARtJREFUeJzt2cEKgkAURuE70fs/stNqQoIyD17UuedbRYuww4+Wtojood0eZx/AXRkOMhxkOMhw0NTheu/Re86PhqnDZSoRLmN1JcJlaFHgn8MSxy/ExUElFpfBxUGGgwwHGQ4yHGQ4yHCQ4SDDQYaDpg43bmQuCZ89dbhMJcJlfMkS4TI8zz6ADFkPaNZcHDTl4obW2vv1uLJ+LuXb+1tcHFTm1vk4761X+Ov9LS4OKhHOB9IXMvVVddh7/vqHi4PKXFWP5uIgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcNALmtokimfsc3EAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_121"/>
+   <g id="matplotlib.axis_122"/>
+   <g id="patch_394">
+    <path d="M 5101.2 376.02 
+L 5101.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_395">
+    <path d="M 5157 376.02 
+L 5157 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_396">
+    <path d="M 5101.2 376.02 
+L 5157 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_397">
+    <path d="M 5101.2 320.22 
+L 5157 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_62">
+   <g id="patch_398">
+    <path d="M 5157 376.02 
+L 5212.8 376.02 
+L 5212.8 320.22 
+L 5157 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pa088b5f5bf)">
+    <image height="56.16" id="imagee29d1732be" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5157" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASdJREFUeJzt2cEKglAQRuG50fs/ctNGF4lEHhy0O+fbVRBy+NG0EREZOuxx9QH8K8NBhoMMBxkOmjpcZkZmzY+GqcNVahGuYnUtwlUY0eDOITMjx4iI85bi4qAWi6vg4iDDQYaDDAcZDjIcZDjIcFCLcK+C72wRrsLz6gOo9PE4abnJP4uLg1qEGyevLaJJuApTnuP2HpWv720faK5X3KMLcnHQlItb7Z3bxrrG5bPt61+5OGjKxX27ip51hXVxUItw/iF9I1Oe47a8c7gR/5CGXBxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDnoD3QQkngSQHykAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_123"/>
+   <g id="matplotlib.axis_124"/>
+   <g id="patch_399">
+    <path d="M 5157 376.02 
+L 5157 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_400">
+    <path d="M 5212.8 376.02 
+L 5212.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_401">
+    <path d="M 5157 376.02 
+L 5212.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_402">
+    <path d="M 5157 320.22 
+L 5212.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_63">
+   <g id="patch_403">
+    <path d="M 5212.8 376.02 
+L 5268.6 376.02 
+L 5268.6 320.22 
+L 5212.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p91e2deb041)">
+    <image height="56.16" id="image536e2d1900" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5212.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAASdJREFUeJzt2cEKglAQRuG50fs/ctNGF4lEHhy0O+fbVRBy+NG0EREZOuxx9QH8K8NBhoMMBxkOmjpcZkZmzY+GqcNVahGuYnUtwlUY0eDOITMjx4iI85bi4qAWi6vg4iDDQYaDDAcZDjIcZDjIcFCLcK+C72wRrsLz6gOo9PE4abnJP4uLg1qEGyevLaJJuApTnuP2HpWv720faK5X3KMLcnHQlItb7Z3bxrrG5bPt61+5OGjKxX27ip51hXVxUItw/iF9I1Oe47a8c7gR/5CGXBxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDnoD3QQkngSQHykAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_125"/>
+   <g id="matplotlib.axis_126"/>
+   <g id="patch_404">
+    <path d="M 5212.8 376.02 
+L 5212.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_405">
+    <path d="M 5268.6 376.02 
+L 5268.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_406">
+    <path d="M 5212.8 376.02 
+L 5268.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_407">
+    <path d="M 5212.8 320.22 
+L 5268.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_64">
+   <g id="patch_408">
+    <path d="M 5268.6 376.02 
+L 5324.4 376.02 
+L 5324.4 320.22 
+L 5268.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p31f6f9edaa)">
+    <image height="56.16" id="imaged03a27f8a7" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5268.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAS1JREFUeJzt2dEKwjAQBdGN+P+f3PhSpaioHbK0Zue8CCIiw6Vq2iKih3a7HP0B/pXhIMNBhoMMB00drvcevef8aJg6XKYS4TJWVyJchhYF/jlsF9daG/KeLg4qsbiIiGV9HLUUFweVWdxoLg4yHGQ4yHCQ4aAS4ZbvL9mtRLjmn/zzuB79ATJlHWJGuDisRLjtUdISY74sSoTLMOU17t217eW5dYX0uMnFQVMu7u6XY/LHb7ydR+ouDppycZ+W5s2ag5UI5w3pE5nyGvds1HVty8VB3h6EXBxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDroB+zImk0fIGaAAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_127"/>
+   <g id="matplotlib.axis_128"/>
+   <g id="patch_409">
+    <path d="M 5268.6 376.02 
+L 5268.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_410">
+    <path d="M 5324.4 376.02 
+L 5324.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_411">
+    <path d="M 5268.6 376.02 
+L 5324.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_412">
+    <path d="M 5268.6 320.22 
+L 5324.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_65">
+   <g id="patch_413">
+    <path d="M 5324.4 376.02 
+L 5380.2 376.02 
+L 5380.2 320.22 
+L 5324.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p470d2d4408)">
+    <image height="56.16" id="imageebf292ef13" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5324.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAS5JREFUeJzt2dEKgkAQRuHZ6P0f2e3GwiwqDw7azvluooiIw4+Wtojooc0uR3+Bf2U4yHCQ4SDDQUOH671H7zk/GoYOl6lEuIzVlQiXoUWBfw7LxbXWdvlMFweVWFxExDQ/7rUUFweVWdzeXBxkOMhwkOEgw0Elwk3f37JZiXDNP/nncT36C2TKuogZ4eKwEuGWl5KmeD5ZrJ//qkS4DEMe494d215em1f4OONuvMDp4qAhF3e312Xyd1wcNOTiPi3NmzUHKxHOG9InMuQxbi3j7OriIG8PQi4OMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAfdACC1J4+otvozAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_129"/>
+   <g id="matplotlib.axis_130"/>
+   <g id="patch_414">
+    <path d="M 5324.4 376.02 
+L 5324.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_415">
+    <path d="M 5380.2 376.02 
+L 5380.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_416">
+    <path d="M 5324.4 376.02 
+L 5380.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_417">
+    <path d="M 5324.4 320.22 
+L 5380.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_66">
+   <g id="patch_418">
+    <path d="M 5380.2 376.02 
+L 5436 376.02 
+L 5436 320.22 
+L 5380.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pd4f6ef8507)">
+    <image height="56.16" id="image7a84510776" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5380.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAS5JREFUeJzt2dEKgkAQRuHZ6P0f2e3GwiwqDw7azvluooiIw4+Wtojooc0uR3+Bf2U4yHCQ4SDDQUOH671H7zk/GoYOl6lEuIzVlQiXoUWBfw7LxbXWdvlMFweVWFxExDQ/7rUUFweVWdzeXBxkOMhwkOEgw0Elwk3f37JZiXDNP/nncT36C2TKuogZ4eKwEuGWl5KmeD5ZrJ//qkS4DEMe494d215em1f4OONuvMDp4qAhF3e312Xyd1wcNOTiPi3NmzUHKxHOG9InMuQxbi3j7OriIG8PQi4OMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAcZDjIcZDjIcJDhIMNBhoMMBxkOMhxkOMhwkOEgw0GGgwwHGQ4yHGQ4yHCQ4SDDQYaDDAfdACC1J4+otvozAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_131"/>
+   <g id="matplotlib.axis_132"/>
+   <g id="patch_419">
+    <path d="M 5380.2 376.02 
+L 5380.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_420">
+    <path d="M 5436 376.02 
+L 5436 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_421">
+    <path d="M 5380.2 376.02 
+L 5436 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_422">
+    <path d="M 5380.2 320.22 
+L 5436 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_67">
+   <g id="patch_423">
+    <path d="M 5436 376.02 
+L 5491.8 376.02 
+L 5491.8 320.22 
+L 5436 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p4524dce92b)">
+    <image height="56.16" id="image10cdd2e5bc" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5436" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_133"/>
+   <g id="matplotlib.axis_134"/>
+   <g id="patch_424">
+    <path d="M 5436 376.02 
+L 5436 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_425">
+    <path d="M 5491.8 376.02 
+L 5491.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_426">
+    <path d="M 5436 376.02 
+L 5491.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_427">
+    <path d="M 5436 320.22 
+L 5491.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_68">
+   <g id="patch_428">
+    <path d="M 5491.8 376.02 
+L 5547.6 376.02 
+L 5547.6 320.22 
+L 5491.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pca27c1954d)">
+    <image height="56.16" id="imagedebf8b649d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5491.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAANJJREFUeJzt2jEKxDAQBMHV4f9/WY4vMu5EGKpesDSTSWtm9vDa7/QBXyVcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFx0nT7gtL3/3+P3WjPzvCiLi9b4ApFYXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcdAP7JwabAjtuPAAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_135"/>
+   <g id="matplotlib.axis_136"/>
+   <g id="patch_429">
+    <path d="M 5491.8 376.02 
+L 5491.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_430">
+    <path d="M 5547.6 376.02 
+L 5547.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_431">
+    <path d="M 5491.8 376.02 
+L 5547.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_432">
+    <path d="M 5491.8 320.22 
+L 5547.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_69">
+   <g id="patch_433">
+    <path d="M 5547.6 376.02 
+L 5603.4 376.02 
+L 5603.4 320.22 
+L 5547.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pb100d79709)">
+    <image height="56.16" id="image4a2223787f" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5547.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAANlJREFUeJzt2jEKwzAUBUH9kPsfOUrj0glkGxGYaQyqxPI6edZae/Gzx+kL/CvhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuGi5+kLnLb39/f4mbk9t7holl8gbr2u76dlWVxkcZHFRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkVv8YAHmalm5soAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_137"/>
+   <g id="matplotlib.axis_138"/>
+   <g id="patch_434">
+    <path d="M 5547.6 376.02 
+L 5547.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_435">
+    <path d="M 5603.4 376.02 
+L 5603.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_436">
+    <path d="M 5547.6 376.02 
+L 5603.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_437">
+    <path d="M 5547.6 320.22 
+L 5603.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_70">
+   <g id="patch_438">
+    <path d="M 5603.4 376.02 
+L 5659.2 376.02 
+L 5659.2 320.22 
+L 5603.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p38ff8f52b1)">
+    <image height="56.16" id="image9a4a5cf4a3" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5603.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOBJREFUeJzt2rEKwyAARVEt/f9ftkuzhJDQu0jhnNFJLm/TOcZYg5+9dl/gXwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRe9d19gt7Xu3+PnnJfnFhfN4QvEpfMSz8uzuMjiHhzLW9/FHUuzuMjiIouLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLPp+fDpdmeWJyAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_139"/>
+   <g id="matplotlib.axis_140"/>
+   <g id="patch_439">
+    <path d="M 5603.4 376.02 
+L 5603.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_440">
+    <path d="M 5659.2 376.02 
+L 5659.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_441">
+    <path d="M 5603.4 376.02 
+L 5659.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_442">
+    <path d="M 5603.4 320.22 
+L 5659.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_71">
+   <g id="patch_443">
+    <path d="M 5659.2 376.02 
+L 5715 376.02 
+L 5715 320.22 
+L 5659.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p8eb5c0a9d8)">
+    <image height="56.16" id="imagebf2ed21fb4" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5659.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOhJREFUeJzt2kGqwkAUBdF+4v633I4VEv2FED6eM82kKS50IJm11l782e3qA/xXwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRferD3CVvc+/w8/M6XOLi2b5BeLJ6xKPlmdxkcUdeLc8i4uEOzAzpzercNHPvsd9artVv8utGllcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXPQAJwMOoO80aJkAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_141"/>
+   <g id="matplotlib.axis_142"/>
+   <g id="patch_444">
+    <path d="M 5659.2 376.02 
+L 5659.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_445">
+    <path d="M 5715 376.02 
+L 5715 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_446">
+    <path d="M 5659.2 376.02 
+L 5715 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_447">
+    <path d="M 5659.2 320.22 
+L 5715 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_72">
+   <g id="patch_448">
+    <path d="M 5715 376.02 
+L 5770.8 376.02 
+L 5770.8 320.22 
+L 5715 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pc99ca57b68)">
+    <image height="56.16" id="image9127ef80d2" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5715" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOhJREFUeJzt2kGqwkAUBdF+4v633I4VEv2FED6eM82kKS4kIZm11l782e3qA/xXwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRferD3CVvc+/w8/M6XWLi2b5BeLJ6xKPlmdxkcUdeLc8i4uEOzAzp3dW4SLhIuGin31z+NT2HPddnuMii4uEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIseQEYOoIaHD7EAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_143"/>
+   <g id="matplotlib.axis_144"/>
+   <g id="patch_449">
+    <path d="M 5715 376.02 
+L 5715 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_450">
+    <path d="M 5770.8 376.02 
+L 5770.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_451">
+    <path d="M 5715 376.02 
+L 5770.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_452">
+    <path d="M 5715 320.22 
+L 5770.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_73">
+   <g id="patch_453">
+    <path d="M 5770.8 376.02 
+L 5826.6 376.02 
+L 5826.6 320.22 
+L 5770.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p4ea0682b80)">
+    <image height="56.16" id="image42f1c10880" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5770.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOlJREFUeJzt2suKwkAURdG64v//cjlWSLQ3Qmhca5pJsTkQ8pi11l782e3qA/xXwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRferD3CVvc+/w8/M6XWLi2b5BeLJ6xKPlmdxkcUdeLc8i4uEOzAzp3dW4SLhIuEi4SLhIuEi4aKffTvyqe1Z9bs8q0YWFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRc9AHLMDqBLfK/3AAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_145"/>
+   <g id="matplotlib.axis_146"/>
+   <g id="patch_454">
+    <path d="M 5770.8 376.02 
+L 5770.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_455">
+    <path d="M 5826.6 376.02 
+L 5826.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_456">
+    <path d="M 5770.8 376.02 
+L 5826.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_457">
+    <path d="M 5770.8 320.22 
+L 5826.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_74">
+   <g id="patch_458">
+    <path d="M 5826.6 376.02 
+L 5882.4 376.02 
+L 5882.4 320.22 
+L 5826.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p0094a679dc)">
+    <image height="56.16" id="imageac5c3fdf33" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5826.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPJJREFUeJzt2r2Kg1AYRdH7hXn/R45p0mTgKrMbCbNWY2EjmwPiz6y1jsWfPe6+gG8lXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRc9HP3BdzlOM6/w8/M6XmLi2b5BeLD7yXulmdxkcVtXC3P4iLhNmbm9M4qXCRcJFwkXCRcJFwkXPRv345cuXp7YnGRZ9WN5/u4W5bFRRYXWVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0AoldEpr/m8zwAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_147"/>
+   <g id="matplotlib.axis_148"/>
+   <g id="patch_459">
+    <path d="M 5826.6 376.02 
+L 5826.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_460">
+    <path d="M 5882.4 376.02 
+L 5882.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_461">
+    <path d="M 5826.6 376.02 
+L 5882.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_462">
+    <path d="M 5826.6 320.22 
+L 5882.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_75">
+   <g id="patch_463">
+    <path d="M 5882.4 376.02 
+L 5938.2 376.02 
+L 5938.2 320.22 
+L 5882.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p1980a7bbab)">
+    <image height="56.16" id="image39bf32915e" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5882.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPNJREFUeJzt2kGKwlAUBdH/pPe/5I4TJwaS0AUSpM+ZiZNQXBBenLXWtvizx90P8K2Ei4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLfu5+gLts2/l7+Jk5/d7ioln+AvFmv8Sj5VlcZHEHrpZncZFwB2bm9JdVuEi4SLhIuEi4SLhIuOjfXkeuXF1PLC6yuB3XkQ+zuJff3WcX4A9xj4ssLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuegI7IhShBT5PowAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_149"/>
+   <g id="matplotlib.axis_150"/>
+   <g id="patch_464">
+    <path d="M 5882.4 376.02 
+L 5882.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_465">
+    <path d="M 5938.2 376.02 
+L 5938.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_466">
+    <path d="M 5882.4 376.02 
+L 5938.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_467">
+    <path d="M 5882.4 320.22 
+L 5938.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_76">
+   <g id="patch_468">
+    <path d="M 5938.2 376.02 
+L 5994 376.02 
+L 5994 320.22 
+L 5938.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pe1c325eb56)">
+    <image height="56.16" id="imagec3056ad47c" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5938.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQBJREFUeJzt2sFqwlAURdF3S///k5tOdFAhCd0gQbLWxIGTsDkoXJ211rb4t6+rH+BTCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJF31f/QBX2bbj3+Fn5vB9i4tm+QvEH69L3FuexUUWt+NseRYXCbdjZg6/WYWLhIuEi4SLhIuEi4SLbnsdOXN2PbG4yOJeuI682e0Xt/dZ5gL8Jre/x/08XuexvLOlPVlcdPvFVRYXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJF/0CRFoangLBFXwAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_151"/>
+   <g id="matplotlib.axis_152"/>
+   <g id="patch_469">
+    <path d="M 5938.2 376.02 
+L 5938.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_470">
+    <path d="M 5994 376.02 
+L 5994 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_471">
+    <path d="M 5938.2 376.02 
+L 5994 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_472">
+    <path d="M 5938.2 320.22 
+L 5994 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_77">
+   <g id="patch_473">
+    <path d="M 5994 376.02 
+L 6049.8 376.02 
+L 6049.8 320.22 
+L 5994 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pd3f1bca3a4)">
+    <image height="56.16" id="image7ab73e04e7" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="5994" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAPlJREFUeJzt2kEKwkAUBcEZ8f5HNq5cKEyCDRIkVUvdhOah8HWOMbbB125nP8C/Ei4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLrqf/QBn2bb93+HnnLvvW1w0h79AvPlc4mp5FhdZ3MLR8iwuEm5hzrn7zSpcJFwkXCRcJFwkXCRcdNnryJGj64nFRRb3wXXkxy6/uNVnmQvwj1x2cY/F60dLe7G4yAU4srhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi46AkcDRejdDm73AAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_153"/>
+   <g id="matplotlib.axis_154"/>
+   <g id="patch_474">
+    <path d="M 5994 376.02 
+L 5994 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_475">
+    <path d="M 6049.8 376.02 
+L 6049.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_476">
+    <path d="M 5994 376.02 
+L 6049.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_477">
+    <path d="M 5994 320.22 
+L 6049.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_78">
+   <g id="patch_478">
+    <path d="M 6049.8 376.02 
+L 6105.6 376.02 
+L 6105.6 320.22 
+L 6049.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p5f60b3751b)">
+    <image height="56.16" id="image1bb1912a4f" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6049.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_155"/>
+   <g id="matplotlib.axis_156"/>
+   <g id="patch_479">
+    <path d="M 6049.8 376.02 
+L 6049.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_480">
+    <path d="M 6105.6 376.02 
+L 6105.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_481">
+    <path d="M 6049.8 376.02 
+L 6105.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_482">
+    <path d="M 6049.8 320.22 
+L 6105.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_79">
+   <g id="patch_483">
+    <path d="M 6105.6 376.02 
+L 6161.4 376.02 
+L 6161.4 320.22 
+L 6105.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p4894a0478a)">
+    <image height="56.16" id="image24ba1f2631" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6105.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAM5JREFUeJzt28ENgwAMBEFD/zXj1MCKKIqYqcBa+XvHzOxw2/nrA/6VcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcNErwl0zs7uz+9ze7xXhvuEYs8vEx0XCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFH9/0CZF1Wak4AAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_157"/>
+   <g id="matplotlib.axis_158"/>
+   <g id="patch_484">
+    <path d="M 6105.6 376.02 
+L 6105.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_485">
+    <path d="M 6161.4 376.02 
+L 6161.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_486">
+    <path d="M 6105.6 376.02 
+L 6161.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_487">
+    <path d="M 6105.6 320.22 
+L 6161.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_80">
+   <g id="patch_488">
+    <path d="M 6161.4 376.02 
+L 6217.2 376.02 
+L 6217.2 320.22 
+L 6161.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p552df9327b)">
+    <image height="56.16" id="imagef0caff200f" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6161.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAANVJREFUeJzt2zEKw0AMAEEp5P9PttOkS5XFwQRmmitPLGq1M3MOX3vcPcC/Ei4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi563j3ALxzvd8/P+77dveQPGxftOLtMbFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRc9ALZrAWbc3awMAAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_159"/>
+   <g id="matplotlib.axis_160"/>
+   <g id="patch_489">
+    <path d="M 6161.4 376.02 
+L 6161.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_490">
+    <path d="M 6217.2 376.02 
+L 6217.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_491">
+    <path d="M 6161.4 376.02 
+L 6217.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_492">
+    <path d="M 6161.4 320.22 
+L 6217.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_81">
+   <g id="patch_493">
+    <path d="M 6217.2 376.02 
+L 6273 376.02 
+L 6273 320.22 
+L 6217.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p6d01fdd800)">
+    <image height="56.16" id="image2cd6298529" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6217.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAN9JREFUeJzt2zEOwjAUBUF/xP2PjCmgpWAViEAzTcrYq9d61lp78bbL2Qf4VcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXXsw9wpNvzO/vxympmPvYvi4tm/eEjuL1fX+moFVpc9JeL+waLi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIvu42wJmYu79+4AAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_161"/>
+   <g id="matplotlib.axis_162"/>
+   <g id="patch_494">
+    <path d="M 6217.2 376.02 
+L 6217.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_495">
+    <path d="M 6273 376.02 
+L 6273 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_496">
+    <path d="M 6217.2 376.02 
+L 6273 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_497">
+    <path d="M 6217.2 320.22 
+L 6273 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_82">
+   <g id="patch_498">
+    <path d="M 6273 376.02 
+L 6328.8 376.02 
+L 6328.8 320.22 
+L 6273 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pf668e9f6cb)">
+    <image height="56.16" id="imagee612a3e8f7" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6273" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOVJREFUeJzt20EKwjAARcHE+5/ZurFQ3fnQFsMMdJ308beZY4xt8LHb1Rf4V8JFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFS4S7P78zLRHuCnMs8EBk215/Yc758zMtLlpicbszl2dx0VKL270v7+hbK7S4aMnFncHiIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4aIHeVwQj9+Xt3sAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_163"/>
+   <g id="matplotlib.axis_164"/>
+   <g id="patch_499">
+    <path d="M 6273 376.02 
+L 6273 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_500">
+    <path d="M 6328.8 376.02 
+L 6328.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_501">
+    <path d="M 6273 376.02 
+L 6328.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_502">
+    <path d="M 6273 320.22 
+L 6328.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_83">
+   <g id="patch_503">
+    <path d="M 6328.8 376.02 
+L 6384.6 376.02 
+L 6384.6 320.22 
+L 6328.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pbde840d880)">
+    <image height="56.16" id="imagef62a424cff" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6328.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAOpJREFUeJzt2jGKwzAARUEp9z9zvE0MSbo8FguZGVAt8fil5hjjGPzssfoBuxIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi7aOtzzdVbYOtxKc2z8Xf84Pp8+57zsbouLtl7cacXyLC66xeJOVy7P4qJbLe70vbx3/7VCi4tuubgrWFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRc9AeNORSNypWSzQAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_165"/>
+   <g id="matplotlib.axis_166"/>
+   <g id="patch_504">
+    <path d="M 6328.8 376.02 
+L 6328.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_505">
+    <path d="M 6384.6 376.02 
+L 6384.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_506">
+    <path d="M 6328.8 376.02 
+L 6384.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_507">
+    <path d="M 6328.8 320.22 
+L 6384.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_84">
+   <g id="patch_508">
+    <path d="M 6384.6 376.02 
+L 6440.4 376.02 
+L 6440.4 320.22 
+L 6384.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p82480430a0)">
+    <image height="56.16" id="image5ab28b99a7" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6384.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAO5JREFUeJzt2sEKwjAURcHE//9m68aCuvMgrSkzkP3jcJeZY4xt8LXb2QesSrhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4aMlw9+c705Lh/sEcC36e3rb3k+ech99gcdGSi9uduTyLi5Ze3O6M5VlcdInF7Y5cnsVFl1rc7nN5r361QouLLrm4I1hcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXPQAfMgYi9bSUYQAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_167"/>
+   <g id="matplotlib.axis_168"/>
+   <g id="patch_509">
+    <path d="M 6384.6 376.02 
+L 6384.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_510">
+    <path d="M 6440.4 376.02 
+L 6440.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_511">
+    <path d="M 6384.6 376.02 
+L 6440.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_512">
+    <path d="M 6384.6 320.22 
+L 6440.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_85">
+   <g id="patch_513">
+    <path d="M 6440.4 376.02 
+L 6496.2 376.02 
+L 6496.2 320.22 
+L 6440.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pe22b58e116)">
+    <image height="56.16" id="image8a285dd20d" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6440.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAP5JREFUeJzt2jFqxDAARUEp5P5HjtKsmxSBPIK1MjOgXjw+2IXmGGMN/uxj9wVOJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXHRkuK/X2enIcO/gc/cFirlebyHn3HYHi4uEi4SLjg631hpr7Xn7fXS4neY4+Ln+z7XNG7+yFhcdvbjLjuVZXPSIxV3uXJ7FRY9a3OW3f7v/WqHFRY9c3B0sLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi76BqNSHIofCyAvAAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_169"/>
+   <g id="matplotlib.axis_170"/>
+   <g id="patch_514">
+    <path d="M 6440.4 376.02 
+L 6440.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_515">
+    <path d="M 6496.2 376.02 
+L 6496.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_516">
+    <path d="M 6440.4 376.02 
+L 6496.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_517">
+    <path d="M 6440.4 320.22 
+L 6496.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_86">
+   <g id="patch_518">
+    <path d="M 6496.2 376.02 
+L 6552 376.02 
+L 6552 320.22 
+L 6496.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p832cc3550a)">
+    <image height="56.16" id="image13f7eee7e6" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6496.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAP5JREFUeJzt2jFqxDAARUEp5P5HjtKsmxSBPIK1MjOgXjx+YYPmGGMN/uxj9wVOJVwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFx0ZLiv19npyHDv4HP3BYq5Xu+E5tx2B4uLhIuEi4SLhIuEi4SLjg631hpr7Xn7fXS4neY4+Ln+z7XNG/8kLC46enGXHcuzuOgRi7vcuTyLix61uMtv33b/tUKLix65uDtYXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFz0DS+aHIrJ9cX6AAAAAElFTkSuQmCC" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_171"/>
+   <g id="matplotlib.axis_172"/>
+   <g id="patch_519">
+    <path d="M 6496.2 376.02 
+L 6496.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_520">
+    <path d="M 6552 376.02 
+L 6552 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_521">
+    <path d="M 6496.2 376.02 
+L 6552 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_522">
+    <path d="M 6496.2 320.22 
+L 6552 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_87">
+   <g id="patch_523">
+    <path d="M 6552 376.02 
+L 6607.8 376.02 
+L 6607.8 320.22 
+L 6552 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p4ff71565c3)">
+    <image height="56.16" id="imagea820f5e959" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6552" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQJJREFUeJzt2jFqxDAARUE55P5HjtKsmg0EMgQLmTfgXjx+YYGuMcYc+bOP3Qc4VeFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4VDhUOFQ4dDR4b5e3w5Hh9vpc/cBxJxvrzau6/YztDh05OKWa8PSlhaHCocKhwqHCocKhwqHjg435/x5i7jJ0eF2usbBz/Xf13bnTaLFoaMXt+xYXotDj1jccufyWhx61OKW3/7t/muFLQ49cnF3aHGocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhwqHCocKhw6Bs9dx2NFnaA1gAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_173"/>
+   <g id="matplotlib.axis_174"/>
+   <g id="patch_524">
+    <path d="M 6552 376.02 
+L 6552 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_525">
+    <path d="M 6607.8 376.02 
+L 6607.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_526">
+    <path d="M 6552 376.02 
+L 6607.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_527">
+    <path d="M 6552 320.22 
+L 6607.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_88">
+   <g id="patch_528">
+    <path d="M 6607.8 376.02 
+L 6663.6 376.02 
+L 6663.6 320.22 
+L 6607.8 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pe4eaf504bd)">
+    <image height="56.16" id="image91488c94a9" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6607.8" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQNJREFUeJzt2kFKxTAARdFU3P+W48QOVBC8fhJSzllBuLxBQ3ONMebgz952H+BUwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRe+7D/Afc379lz6va4yxZg0WFx25uO9Luz6XtpLFRUcu7rZjaTeLi4SLhIuEi4SLhIuEi44ON+f8cYtY5ehwO13j4Of6O++sFhcdvbjbjuVZXPSIxd1WLs/iokct7vbbt92rVmhx0SMXt4LFRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkXCRcJFwkUfFT0flHyrUPMAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_175"/>
+   <g id="matplotlib.axis_176"/>
+   <g id="patch_529">
+    <path d="M 6607.8 376.02 
+L 6607.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_530">
+    <path d="M 6663.6 376.02 
+L 6663.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_531">
+    <path d="M 6607.8 376.02 
+L 6663.6 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_532">
+    <path d="M 6607.8 320.22 
+L 6663.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_89">
+   <g id="patch_533">
+    <path d="M 6663.6 376.02 
+L 6719.4 376.02 
+L 6719.4 320.22 
+L 6663.6 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p61bed1d043)">
+    <image height="56.16" id="imagedc108edcf4" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6663.6" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQ9JREFUeJzt2UtuhDAABUET5f5XdhYZNllkkhYfGVWdwGo9IcDbGGMO/u3j7gOsSrhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi46PPuA5xhzu8bz7ltY4xz1mFx0TYWvpDel/XO9lrekSwuWvIZ93NpZyzqHYuLllzc7o6l7SwuEi4SLhIuEi4SLhIuWjrcnPPP36tHWzrcnR71d+TKLwmLi5Ze3O6O5Vlc9IjF7a5cnsVFj1rc7rd3u6NWaHHRIxd3BYuLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi74ADcEjkh8cZ7kAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_177"/>
+   <g id="matplotlib.axis_178"/>
+   <g id="patch_534">
+    <path d="M 6663.6 376.02 
+L 6663.6 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_535">
+    <path d="M 6719.4 376.02 
+L 6719.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_536">
+    <path d="M 6663.6 376.02 
+L 6719.4 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_537">
+    <path d="M 6663.6 320.22 
+L 6719.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_90">
+   <g id="patch_538">
+    <path d="M 6719.4 376.02 
+L 6775.2 376.02 
+L 6775.2 320.22 
+L 6719.4 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p338bc1e112)">
+    <image height="56.16" id="imageb516e27e92" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6719.4" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQ9JREFUeJzt2stqhEAABVEN+f9PTmeT3uRFpjDTtJyzcakUF1H0PI5jHDzsZfUF7Eq4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuOh19QX8hzG+fvE8z/PSc1hctPXivlvWT94+jlctxeKiLRf3eWlX37/+wuKiLRc3rVjaZHGRcJFwkXCRcJFwkXDR1uHGGA+9r15p63ArncfGv+uvfGe1uGjrxU0rlmdx0S0WNz1zeRYX3Wpx02/Pdlet0OKiWy7uGSwuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLnoHBisikyMlipkAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_179"/>
+   <g id="matplotlib.axis_180"/>
+   <g id="patch_539">
+    <path d="M 6719.4 376.02 
+L 6719.4 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_540">
+    <path d="M 6775.2 376.02 
+L 6775.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_541">
+    <path d="M 6719.4 376.02 
+L 6775.2 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_542">
+    <path d="M 6719.4 320.22 
+L 6775.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_91">
+   <g id="patch_543">
+    <path d="M 6775.2 376.02 
+L 6831 376.02 
+L 6831 320.22 
+L 6775.2 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#pdeef49c969)">
+    <image height="56.16" id="imageb3588204a1" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6775.2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAQ9JREFUeJzt2stqhEAABVEN+f9PTmeT3uRFpjDTtJyzcakUF1H0PI5jHDzsZfUF7Eq4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuOh19QX8hzG+fvE8z/PSc1hctPXivlvWT94+jlctxeKiLRf3eWlX37/+wuKiLRc3rVjaZHGRcJFwkXCRcJFwkXDR1uHGGA+9r15p63ArncfGv+uvfGe1uGjrxU0rlmdx0S0WNz1zeRYX3Wpx02/Pdlet0OKiWy7uGSwuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLhIuEi4SLnoHBisikyMlipkAAAAASUVORK5CYII=" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_181"/>
+   <g id="matplotlib.axis_182"/>
+   <g id="patch_544">
+    <path d="M 6775.2 376.02 
+L 6775.2 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_545">
+    <path d="M 6831 376.02 
+L 6831 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_546">
+    <path d="M 6775.2 376.02 
+L 6831 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_547">
+    <path d="M 6775.2 320.22 
+L 6831 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_92">
+   <g id="patch_548">
+    <path d="M 6831 376.02 
+L 6886.8 376.02 
+L 6886.8 320.22 
+L 6831 320.22 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g clip-path="url(#p0456bff353)">
+    <image height="56.16" id="imagedecb20b935" transform="scale(1 -1)translate(0 -56.16)" width="56.16" x="6831" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAE4AAABOCAYAAACOqiAdAAAABHNCSVQICAgIfAhkiAAAAL1JREFUeJzt0MENwCAQwLCD/XduZyAfhGRPEGXNzDcc27cDXmVcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRcZFxkXGRc9ANv7AGb2DvwogAAAABJRU5ErkJggg==" y="-319.86"/>
+   </g>
+   <g id="matplotlib.axis_183"/>
+   <g id="matplotlib.axis_184"/>
+   <g id="patch_549">
+    <path d="M 6831 376.02 
+L 6831 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_550">
+    <path d="M 6886.8 376.02 
+L 6886.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_551">
+    <path d="M 6831 376.02 
+L 6886.8 376.02 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_552">
+    <path d="M 6831 320.22 
+L 6886.8 320.22 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_93">
+   <g id="patch_553">
+    <path d="M 1809 837.36 
+L 13024.8 837.36 
+L 13024.8 402.48 
+L 1809 402.48 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g id="patch_554">
+    <path clip-path="url(#p2191a87dac)" d="M 1809 837.36 
+L 2534.4 837.36 
+L 2534.4 -32.4 
+L 1809 -32.4 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_555">
+    <path clip-path="url(#p2191a87dac)" d="M 2534.4 837.36 
+L 3650.4 837.36 
+L 3650.4 -32.4 
+L 2534.4 -32.4 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_556">
+    <path clip-path="url(#p2191a87dac)" d="M 3650.4 837.36 
+L 4878 837.36 
+L 4878 -32.4 
+L 3650.4 -32.4 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_557">
+    <path clip-path="url(#p2191a87dac)" d="M 4878 837.36 
+L 5491.8 837.36 
+L 5491.8 -32.4 
+L 4878 -32.4 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_558">
+    <path clip-path="url(#p2191a87dac)" d="M 5491.8 837.36 
+L 6886.8 837.36 
+L 6886.8 -32.4 
+L 5491.8 -32.4 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="matplotlib.axis_185"/>
+   <g id="matplotlib.axis_186"/>
+   <g id="patch_559">
+    <path d="M 1809 837.36 
+L 1809 402.48 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_560">
+    <path d="M 13024.8 837.36 
+L 13024.8 402.48 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_561">
+    <path d="M 1809 837.36 
+L 13024.8 837.36 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_562">
+    <path d="M 1809 402.48 
+L 13024.8 402.48 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_94">
+   <g id="patch_563">
+    <path d="M 1809 2033.28 
+L 13024.8 2033.28 
+L 13024.8 1707.12 
+L 1809 1707.12 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g id="patch_564">
+    <path clip-path="url(#pcbf1029d16)" d="M 1809 2033.28 
+L 2534.4 2033.28 
+L 2534.4 1380.96 
+L 1809 1380.96 
+z
+" style="fill:#00ff5b;"/>
+   </g>
+   <g id="patch_565">
+    <path clip-path="url(#pcbf1029d16)" d="M 2534.4 2033.28 
+L 3650.4 2033.28 
+L 3650.4 1380.96 
+L 2534.4 1380.96 
+z
+" style="fill:#00ecff;"/>
+   </g>
+   <g id="patch_566">
+    <path clip-path="url(#pcbf1029d16)" d="M 3762 2033.28 
+L 4878 2033.28 
+L 4878 1380.96 
+L 3762 1380.96 
+z
+" style="fill:#b400ff;"/>
+   </g>
+   <g id="patch_567">
+    <path clip-path="url(#pcbf1029d16)" d="M 5045.4 2033.28 
+L 5491.8 2033.28 
+L 5491.8 1380.96 
+L 5045.4 1380.96 
+z
+" style="fill:#0005ff;"/>
+   </g>
+   <g id="patch_568">
+    <path clip-path="url(#pcbf1029d16)" d="M 5659.2 2033.28 
+L 6886.8 2033.28 
+L 6886.8 1380.96 
+L 5659.2 1380.96 
+z
+" style="fill:#ff00bf;"/>
+   </g>
+   <g id="matplotlib.axis_187"/>
+   <g id="matplotlib.axis_188"/>
+   <g id="patch_569">
+    <path d="M 1809 2033.28 
+L 1809 1707.12 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_570">
+    <path d="M 13024.8 2033.28 
+L 13024.8 1707.12 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_571">
+    <path d="M 1809 2033.28 
+L 13024.8 2033.28 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_572">
+    <path d="M 1809 1707.12 
+L 13024.8 1707.12 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+  <g id="axes_95">
+   <g id="patch_573">
+    <path d="M 1809 1707.12 
+L 13024.8 1707.12 
+L 13024.8 1272.24 
+L 1809 1272.24 
+z
+" style="fill:#ffffff;"/>
+   </g>
+   <g id="matplotlib.axis_189"/>
+   <g id="matplotlib.axis_190"/>
+   <g id="line2d_1">
+    <path clip-path="url(#p6b42844709)" d="M 1809 1292.753208 
+L 1865.079 1292.753208 
+L 1921.158 1292.753208 
+L 1977.237 1292.753208 
+L 2033.316 1292.753208 
+L 2089.395 1292.753208 
+L 2145.474 1292.753208 
+L 2201.553 1292.753208 
+L 2257.632 1292.753208 
+L 2313.711 1292.753208 
+L 2369.79 1292.753208 
+L 2425.869 1292.753208 
+L 2481.948 1292.753208 
+L 2538.027 1292.753208 
+L 2594.106 1292.753208 
+L 2650.185 1292.753208 
+L 2706.264 1292.753208 
+L 2762.343 1292.753208 
+L 2818.422 1292.753208 
+L 2874.501 1292.753208 
+L 2930.58 1292.753208 
+L 2986.659 1292.753208 
+L 3042.738 1292.753208 
+L 3098.817 1292.753208 
+L 3154.896 1292.753208 
+L 3210.975 1292.753208 
+L 3267.054 1292.753208 
+L 3323.133 1292.753208 
+L 3379.212 1292.753208 
+L 3435.291 1292.753208 
+L 3491.37 1292.753208 
+L 3547.449 1292.753208 
+L 3603.528 1292.753208 
+L 3659.607 1703.017358 
+L 3715.686 1703.017358 
+L 3771.765 1292.753208 
+L 3827.844 1292.753208 
+L 3883.923 1292.753208 
+L 3940.002 1292.753208 
+L 3996.081 1292.753208 
+L 4052.16 1292.753208 
+L 4108.239 1292.753208 
+L 4164.318 1292.753208 
+L 4220.397 1292.753208 
+L 4276.476 1292.753208 
+L 4332.555 1292.753208 
+L 4388.634 1292.753208 
+L 4444.713 1292.753208 
+L 4500.792 1292.753208 
+L 4556.871 1292.753208 
+L 4612.95 1292.753208 
+L 4669.029 1292.753208 
+L 4725.108 1292.753208 
+L 4781.187 1292.753208 
+L 4837.266 1292.753208 
+L 4893.345 1702.776992 
+L 4949.424 1703.017358 
+L 5005.503 1703.017358 
+L 5061.582 1292.807152 
+L 5117.661 1354.809697 
+L 5173.74 1292.753208 
+L 5229.819 1292.753208 
+L 5285.898 1292.753208 
+L 5341.977 1292.753208 
+L 5398.056 1292.753208 
+L 5454.135 1292.753208 
+L 5510.214 1703.017358 
+L 5566.293 1703.017358 
+L 5622.372 1703.017358 
+L 5678.451 1337.44565 
+L 5734.53 1292.753208 
+L 5790.609 1292.753208 
+L 5846.688 1292.753208 
+L 5902.767 1292.753208 
+L 5958.846 1292.753208 
+L 6014.925 1292.753208 
+L 6071.004 1292.753208 
+L 6127.083 1292.753208 
+L 6183.162 1292.753208 
+L 6239.241 1292.753208 
+L 6295.32 1292.753208 
+L 6351.399 1292.753208 
+L 6407.478 1292.753208 
+L 6463.557 1292.753208 
+L 6519.636 1292.753208 
+L 6575.715 1292.753208 
+L 6631.794 1292.753208 
+L 6687.873 1292.753208 
+L 6743.952 1292.753208 
+L 6800.031 1292.753208 
+L 6856.11 1295.241097 
+" style="fill:none;stroke:#1f77b4;stroke-linecap:square;stroke-width:10;"/>
+   </g>
+   <g id="patch_574">
+    <path d="M 1809 1707.12 
+L 1809 1272.24 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_575">
+    <path d="M 13024.8 1707.12 
+L 13024.8 1272.24 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_576">
+    <path d="M 1809 1707.12 
+L 13024.8 1707.12 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+   <g id="patch_577">
+    <path d="M 1809 1272.24 
+L 13024.8 1272.24 
+" style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:0.8;"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8e23ff9ca9">
+   <rect height="434.88" width="11215.8" x="1809" y="837.36"/>
+  </clipPath>
+  <clipPath id="p5708d057c7">
+   <rect height="55.8" width="55.8" x="1809" y="320.22"/>
+  </clipPath>
+  <clipPath id="pfa926b0732">
+   <rect height="55.8" width="55.8" x="1864.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p23f0c3727c">
+   <rect height="55.8" width="55.8" x="1920.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc1450c2e92">
+   <rect height="55.8" width="55.8" x="1976.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p7b240eec72">
+   <rect height="55.8" width="55.8" x="2032.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p5e8d37191a">
+   <rect height="55.8" width="55.8" x="2088" y="320.22"/>
+  </clipPath>
+  <clipPath id="pe61c5014a0">
+   <rect height="55.8" width="55.8" x="2143.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p6aedce4ad8">
+   <rect height="55.8" width="55.8" x="2199.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p6073705e7a">
+   <rect height="55.8" width="55.8" x="2255.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p17732e56d9">
+   <rect height="55.8" width="55.8" x="2311.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc2516be1ca">
+   <rect height="55.8" width="55.8" x="2367" y="320.22"/>
+  </clipPath>
+  <clipPath id="p7e39936ed0">
+   <rect height="55.8" width="55.8" x="2422.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p08393d6b30">
+   <rect height="55.8" width="55.8" x="2478.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p5ae599831c">
+   <rect height="55.8" width="55.8" x="2534.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pb4f3a1acc3">
+   <rect height="55.8" width="55.8" x="2590.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p95b4a133c3">
+   <rect height="55.8" width="55.8" x="2646" y="320.22"/>
+  </clipPath>
+  <clipPath id="p2ce45ac9f0">
+   <rect height="55.8" width="55.8" x="2701.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p1372ddc4a7">
+   <rect height="55.8" width="55.8" x="2757.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p434c08aa6d">
+   <rect height="55.8" width="55.8" x="2813.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p0651cd6738">
+   <rect height="55.8" width="55.8" x="2869.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p7d9c7126f0">
+   <rect height="55.8" width="55.8" x="2925" y="320.22"/>
+  </clipPath>
+  <clipPath id="p70f3ee3aa6">
+   <rect height="55.8" width="55.8" x="2980.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc1c712245c">
+   <rect height="55.8" width="55.8" x="3036.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p581fccdcbd">
+   <rect height="55.8" width="55.8" x="3092.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p913b4f75a3">
+   <rect height="55.8" width="55.8" x="3148.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="pcb6efd8fbc">
+   <rect height="55.8" width="55.8" x="3204" y="320.22"/>
+  </clipPath>
+  <clipPath id="p5df97ce33c">
+   <rect height="55.8" width="55.8" x="3259.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="pe9c8fb559f">
+   <rect height="55.8" width="55.8" x="3315.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p9b8dfd944e">
+   <rect height="55.8" width="55.8" x="3371.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p24153b038e">
+   <rect height="55.8" width="55.8" x="3427.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p44eaf67734">
+   <rect height="55.8" width="55.8" x="3483" y="320.22"/>
+  </clipPath>
+  <clipPath id="p3226902d15">
+   <rect height="55.8" width="55.8" x="3538.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p0e70cd4496">
+   <rect height="55.8" width="55.8" x="3594.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc0b04998c6">
+   <rect height="55.8" width="55.8" x="3650.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p992636f10c">
+   <rect height="55.8" width="55.8" x="3706.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p245dfd961e">
+   <rect height="55.8" width="55.8" x="3762" y="320.22"/>
+  </clipPath>
+  <clipPath id="p9007516a9e">
+   <rect height="55.8" width="55.8" x="3817.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p3e48b40849">
+   <rect height="55.8" width="55.8" x="3873.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc518372585">
+   <rect height="55.8" width="55.8" x="3929.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p81dfeefc16">
+   <rect height="55.8" width="55.8" x="3985.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p86eaa008b6">
+   <rect height="55.8" width="55.8" x="4041" y="320.22"/>
+  </clipPath>
+  <clipPath id="p3b8667c00a">
+   <rect height="55.8" width="55.8" x="4096.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p0af8b3fb71">
+   <rect height="55.8" width="55.8" x="4152.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p539f9bb510">
+   <rect height="55.8" width="55.8" x="4208.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pe881a9db75">
+   <rect height="55.8" width="55.8" x="4264.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p18d940c511">
+   <rect height="55.8" width="55.8" x="4320" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc28e04d303">
+   <rect height="55.8" width="55.8" x="4375.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p3d3f3a78c1">
+   <rect height="55.8" width="55.8" x="4431.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p59126b2008">
+   <rect height="55.8" width="55.8" x="4487.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc029a59d08">
+   <rect height="55.8" width="55.8" x="4543.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p946e24acc7">
+   <rect height="55.8" width="55.8" x="4599" y="320.22"/>
+  </clipPath>
+  <clipPath id="pbea5815147">
+   <rect height="55.8" width="55.8" x="4654.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p9de678839e">
+   <rect height="55.8" width="55.8" x="4710.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p7b3a384d59">
+   <rect height="55.8" width="55.8" x="4766.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pd2bc163304">
+   <rect height="55.8" width="55.8" x="4822.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p1fde74cadb">
+   <rect height="55.8" width="55.8" x="4878" y="320.22"/>
+  </clipPath>
+  <clipPath id="p52fe923a46">
+   <rect height="55.8" width="55.8" x="4933.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p038512dcfb">
+   <rect height="55.8" width="55.8" x="4989.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="pfa7ce641cd">
+   <rect height="55.8" width="55.8" x="5045.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p04bc3ca372">
+   <rect height="55.8" width="55.8" x="5101.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="pa088b5f5bf">
+   <rect height="55.8" width="55.8" x="5157" y="320.22"/>
+  </clipPath>
+  <clipPath id="p91e2deb041">
+   <rect height="55.8" width="55.8" x="5212.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p31f6f9edaa">
+   <rect height="55.8" width="55.8" x="5268.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p470d2d4408">
+   <rect height="55.8" width="55.8" x="5324.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pd4f6ef8507">
+   <rect height="55.8" width="55.8" x="5380.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p4524dce92b">
+   <rect height="55.8" width="55.8" x="5436" y="320.22"/>
+  </clipPath>
+  <clipPath id="pca27c1954d">
+   <rect height="55.8" width="55.8" x="5491.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="pb100d79709">
+   <rect height="55.8" width="55.8" x="5547.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p38ff8f52b1">
+   <rect height="55.8" width="55.8" x="5603.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p8eb5c0a9d8">
+   <rect height="55.8" width="55.8" x="5659.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="pc99ca57b68">
+   <rect height="55.8" width="55.8" x="5715" y="320.22"/>
+  </clipPath>
+  <clipPath id="p4ea0682b80">
+   <rect height="55.8" width="55.8" x="5770.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p0094a679dc">
+   <rect height="55.8" width="55.8" x="5826.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p1980a7bbab">
+   <rect height="55.8" width="55.8" x="5882.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pe1c325eb56">
+   <rect height="55.8" width="55.8" x="5938.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="pd3f1bca3a4">
+   <rect height="55.8" width="55.8" x="5994" y="320.22"/>
+  </clipPath>
+  <clipPath id="p5f60b3751b">
+   <rect height="55.8" width="55.8" x="6049.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p4894a0478a">
+   <rect height="55.8" width="55.8" x="6105.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p552df9327b">
+   <rect height="55.8" width="55.8" x="6161.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p6d01fdd800">
+   <rect height="55.8" width="55.8" x="6217.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="pf668e9f6cb">
+   <rect height="55.8" width="55.8" x="6273" y="320.22"/>
+  </clipPath>
+  <clipPath id="pbde840d880">
+   <rect height="55.8" width="55.8" x="6328.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p82480430a0">
+   <rect height="55.8" width="55.8" x="6384.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="pe22b58e116">
+   <rect height="55.8" width="55.8" x="6440.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="p832cc3550a">
+   <rect height="55.8" width="55.8" x="6496.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p4ff71565c3">
+   <rect height="55.8" width="55.8" x="6552" y="320.22"/>
+  </clipPath>
+  <clipPath id="pe4eaf504bd">
+   <rect height="55.8" width="55.8" x="6607.8" y="320.22"/>
+  </clipPath>
+  <clipPath id="p61bed1d043">
+   <rect height="55.8" width="55.8" x="6663.6" y="320.22"/>
+  </clipPath>
+  <clipPath id="p338bc1e112">
+   <rect height="55.8" width="55.8" x="6719.4" y="320.22"/>
+  </clipPath>
+  <clipPath id="pdeef49c969">
+   <rect height="55.8" width="55.8" x="6775.2" y="320.22"/>
+  </clipPath>
+  <clipPath id="p0456bff353">
+   <rect height="55.8" width="55.8" x="6831" y="320.22"/>
+  </clipPath>
+  <clipPath id="p2191a87dac">
+   <rect height="434.88" width="11215.8" x="1809" y="402.48"/>
+  </clipPath>
+  <clipPath id="pcbf1029d16">
+   <rect height="326.16" width="11215.8" x="1809" y="1707.12"/>
+  </clipPath>
+  <clipPath id="p6b42844709">
+   <rect height="434.88" width="11215.8" x="1809" y="1272.24"/>
+  </clipPath>
+ </defs>
+</svg>

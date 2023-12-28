@@ -1,0 +1,5 @@
+{
+"thresholdCuDi" : 2500,
+"multiplierCoord" : 0.004,
+"dimensionsOutputImage" : [30,30]
+}
